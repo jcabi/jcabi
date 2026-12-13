@@ -2,11 +2,12 @@
 - added: 8
   cycles: 1
   deleted: 8
+  error: 'Judge eliminate-ghosts stopped by timeout after 77s: execution expired'
   inserted: 8
-  seconds: 741.246338199
+  seconds: 900.263611659
   version: 0.61.1
   what: judges-summary
-  when: 2026-11-25 17:39:46.711262199 Z
+  when: 2026-12-13 03:17:16.420237238 Z
 - _id: 135
   _job: 16435
   _time: 2025-03-31 16:17:47.672268783 Z
@@ -13395,20 +13396,6 @@
   where: github
   who: 526301
   why: Pushed 7a4c6aced to the default branch 'master' in jcabi/jcabi-dynamodb-maven-plugin
-- _id: 754176
-  _job: 21150901948
-  _time: 2026-01-19 20:46:54.536791737 Z
-  _version: 0.19.2/0.58.1/0.17.9
-  branch: renovate/com.jcabi-jcabi-1.x
-  details: The missing pull jcabi/jcabi-manifests#103 has been opened by @renovate[bot].
-  is_human: 0
-  issue: 103
-  repository: 12584841
-  tombstone: 2026-11-24 23:20:20.160330001 Z
-  what: pull-was-opened
-  when: 2026-01-10 00:48:08.000000000 Z
-  where: github
-  who: 29139614
 - _id: 754189
   _job: 21157447450
   _time: 2026-01-20 02:33:20.813308213 Z
@@ -13828,19 +13815,6 @@
   when: 2026-03-11 03:15:51.000000000 Z
   where: github
   who: 29139614
-- _id: 757147
-  _job: 23043623043
-  _time: 2026-03-13 09:05:34.828838191 Z
-  _version: 0.19.9/0.60.1/0.17.15
-  details: The missing issue jcabi/jcabi-ssl-maven-plugin#68 has been opened by @yegor256.
-  is_human: 1
-  issue: 68
-  repository: 12591356
-  tombstone: 2026-11-24 23:20:20.441475393 Z
-  what: issue-was-opened
-  when: 2026-03-13 07:43:26.000000000 Z
-  where: github
-  who: 526301
 - _id: 757172
   _job: 23047795368
   _time: 2026-03-13 11:02:12.035668368 Z
@@ -13856,40 +13830,6 @@
   when: 2026-03-13 10:01:50.000000000 Z
   where: github
   who: 29139614
-- _id: 757271
-  _job: 23059193822
-  _time: 2026-03-13 16:00:00.360023333 Z
-  _version: 0.19.9/0.60.1/0.17.15
-  details: The issue jcabi/jcabi-ssl-maven-plugin#68 has been closed by @yegor256.
-  done: 2026-11-24 23:20:20.421547865 Z
-  event_id: 7377247532
-  event_type: IssuesEvent
-  is_human: 1
-  issue: 68
-  repository: 12591356
-  tombstone: 2026-11-24 23:20:28.356044935 Z
-  what: issue-was-closed
-  when: 2026-03-13 15:16:21.000000000 Z
-  where: github
-  who: 526301
-- _id: 757451
-  _job: 64820
-  _time: 2026-03-13 23:58:39.283756685 Z
-  _version: 0.19.9/0.60.1/0.17.15
-  award: 12
-  details: It's time to reward @yegor256 for the bug resolved in jcabi/jcabi#549 in
-    0 hours, the reward amount is 12.
-  href: https://github.com/jcabi/jcabi/issues/549/#issuecomment-4058803207
-  is_human: 1
-  issue: 549
-  receipt: receipt-#65296
-  repository: 4174608
-  tombstone: 2026-11-24 02:40:11.773311705 Z
-  what: resolved-bug-was-rewarded
-  when: 2026-03-13 23:57:41.880066818 Z
-  where: github
-  who: 526301
-  why: Resolved bug in jcabi/jcabi#549
 - _id: 757466
   _job: 64829
   _time: 2026-03-14 03:23:55.144507975 Z
@@ -15112,8 +15052,7 @@
   - '45'
   - '48'
   - 50-51
-  - 53-67
-  - 69-73
+  - 53-73
   repository: 12591356
   what: tombstone
   where: github
@@ -25397,36 +25336,6 @@
   when: &168 2026-04-28 09:47:08.000000000 Z
   where: github
   who: 526301
-- _id: 765181
-  _job: 25071889092
-  _time: 2026-04-28 18:59:18.772805578 Z
-  _version: 0.19.9/0.60.2/0.17.17
-  branch: renovate/com.jcabi-jcabi-1.x
-  comments: 0
-  comments_appreciated: 0
-  comments_by_author: 0
-  comments_by_reviewers: 0
-  comments_resolved: 0
-  comments_to_code: 0
-  details: The pull request jcabi/jcabi-manifests#103 has been closed by @renovate[bot],
-    with 2 HoC and 0 comments.
-  done: 2026-11-24 23:20:20.141105231 Z
-  event_id: 8876204043
-  event_type: PullRequestEvent
-  failed_builds: 6
-  files: 1
-  hoc: 2
-  is_human: 0
-  issue: 103
-  repository: 12584841
-  reviews: 0
-  succeeded_builds: 8
-  suggestions: 0
-  tombstone: 2026-11-24 23:20:28.377502354 Z
-  what: pull-was-closed
-  when: 2026-03-13 15:04:45.000000000 Z
-  where: github
-  who: 29139614
 - _id: 765182
   _job: 25071889092
   _time: 2026-04-28 18:59:33.951047607 Z
@@ -56619,6 +56528,7 @@
   _version: 0.19.10/0.60.3/0.17.17
   issues:
   - '1'
+  - '209'
   - '412'
   - '419'
   - '421'
@@ -65927,7 +65837,7 @@
   issue: 588
   repository: 16312153
   what: issue-was-opened
-  when: 2026-06-09 00:14:37.000000000 Z
+  when: &2691 2026-06-09 00:14:37.000000000 Z
   where: github
   who: 9535667
 - _id: 772650
@@ -74141,8 +74051,7 @@
   - 50-53
   - 55-58
   - '60'
-  - 62-102
-  - 104-106
+  - 62-106
   repository: 12584841
   what: tombstone
   where: github
@@ -79315,11 +79224,11 @@
   assignees_were_scanned: 0
   closures_were_checked: 0
   earliest_issue_was_found: 1
-  events_were_scanned: 21256549523
+  events_were_scanned: 23211781981
   issues_were_scanned: 0
   labels_were_scanned: 0
   latest_issue_was_found: 137
-  merges_were_scanned: 0
+  merges_were_scanned: 110
   min_issue_was_found: 72
   min_pull_was_found: 0
   repository: 12587970
@@ -80310,11 +80219,11 @@
   assignees_were_scanned: 0
   closures_were_checked: 0
   earliest_issue_was_found: 1
-  events_were_scanned: 21221994643
+  events_were_scanned: 29969877861
   issues_were_scanned: 0
   labels_were_scanned: 0
   latest_issue_was_found: 243
-  merges_were_scanned: 0
+  merges_were_scanned: 335
   min_issue_was_found: 45
   min_pull_was_found: 0
   repository: 13359002
@@ -80547,7 +80456,7 @@
   assignees_were_scanned: 0
   closures_were_checked: 0
   earliest_issue_was_found: 1
-  events_were_scanned: 28107975837
+  events_were_scanned: 29973921286
   labels_were_scanned: 0
   latest_issue_was_found: 86
   merges_were_scanned: 0
@@ -80774,11 +80683,11 @@
   assignees_were_scanned: 0
   closures_were_checked: 0
   earliest_issue_was_found: 1
-  events_were_scanned: 21193271742
+  events_were_scanned: 22484513853
   issues_were_scanned: 0
   labels_were_scanned: 0
   latest_issue_was_found: 40
-  merges_were_scanned: 0
+  merges_were_scanned: 85
   min_issue_was_found: 0
   min_pull_was_found: 0
   repository: 15208785
@@ -80792,11 +80701,11 @@
   assignees_were_scanned: 0
   closures_were_checked: 0
   earliest_issue_was_found: 1
-  events_were_scanned: 21221524810
+  events_were_scanned: 29978812162
   issues_were_scanned: 0
   labels_were_scanned: 0
   latest_issue_was_found: 289
-  merges_were_scanned: 0
+  merges_were_scanned: 383
   min_issue_was_found: 59
   min_pull_was_found: 0
   repository: 12947626
@@ -81725,11 +81634,11 @@
   assignees_were_scanned: 0
   closures_were_checked: 0
   earliest_issue_was_found: 1
-  events_were_scanned: 28200551021
+  events_were_scanned: 29918737924
   issues_were_scanned: 0
   labels_were_scanned: 0
   latest_issue_was_found: 66
-  merges_were_scanned: 0
+  merges_were_scanned: 165
   min_issue_was_found: 52
   min_pull_was_found: 0
   repository: 12591356
@@ -81743,11 +81652,11 @@
   assignees_were_scanned: 0
   closures_were_checked: 0
   earliest_issue_was_found: 1
-  events_were_scanned: 21223799610
+  events_were_scanned: 29951847307
   issues_were_scanned: 0
   labels_were_scanned: 0
   latest_issue_was_found: 316
-  merges_were_scanned: 0
+  merges_were_scanned: 416
   min_issue_was_found: 0
   min_pull_was_found: 0
   repository: 13624455
@@ -81761,11 +81670,11 @@
   assignees_were_scanned: 0
   closures_were_checked: 0
   earliest_issue_was_found: 1
-  events_were_scanned: 28233420386
+  events_were_scanned: 29975387096
   issues_were_scanned: 0
   labels_were_scanned: 0
   latest_issue_was_found: 422
-  merges_were_scanned: 0
+  merges_were_scanned: 487
   min_issue_was_found: 0
   min_pull_was_found: 0
   repository: 12590126
@@ -81779,11 +81688,11 @@
   assignees_were_scanned: 0
   closures_were_checked: 244
   earliest_issue_was_found: 1
-  events_were_scanned: 21222224405
+  events_were_scanned: 29973996470
   issues_were_scanned: 0
   labels_were_scanned: 0
   latest_issue_was_found: 194
-  merges_were_scanned: 0
+  merges_were_scanned: 312
   min_issue_was_found: 0
   min_pull_was_found: 0
   repository: 12591138
@@ -82170,7 +82079,7 @@
   assignees_were_scanned: 0
   closures_were_checked: 0
   earliest_issue_was_found: 16
-  events_were_scanned: 28126579971
+  events_were_scanned: 23214813940
   issues_were_scanned: 0
   labels_were_scanned: 0
   latest_issue_was_found: 34
@@ -82188,11 +82097,11 @@
   assignees_were_scanned: 0
   closures_were_checked: 0
   earliest_issue_was_found: 1
-  events_were_scanned: 21232122838
+  events_were_scanned: 29974617417
   issues_were_scanned: 0
   labels_were_scanned: 0
   latest_issue_was_found: 573
-  merges_were_scanned: 0
+  merges_were_scanned: 618
   min_issue_was_found: 166
   min_pull_was_found: 0
   repository: 16312153
@@ -82221,11 +82130,11 @@
   assignees_were_scanned: 0
   closures_were_checked: 0
   earliest_issue_was_found: 1
-  events_were_scanned: 21264654587
+  events_were_scanned: 23210558506
   issues_were_scanned: 0
   labels_were_scanned: 0
   latest_issue_was_found: 64
-  merges_were_scanned: 0
+  merges_were_scanned: 126
   min_issue_was_found: 12
   min_pull_was_found: 0
   repository: 12591371
@@ -82283,7 +82192,7 @@
   assignees_were_scanned: 0
   closures_were_checked: 0
   earliest_issue_was_found: 1
-  events_were_scanned: 27716055955
+  events_were_scanned: 29186615354
   issues_were_scanned: 0
   labels_were_scanned: 0
   latest_issue_was_found: 39
@@ -82301,10 +82210,10 @@
   assignees_were_scanned: 0
   closures_were_checked: 0
   earliest_issue_was_found: 1
-  events_were_scanned: 21213480710
+  events_were_scanned: 29952776289
   labels_were_scanned: 0
   latest_issue_was_found: 66
-  merges_were_scanned: 0
+  merges_were_scanned: 148
   min_issue_was_found: 0
   min_pull_was_found: 0
   repository: 12591339
@@ -82318,11 +82227,11 @@
   assignees_were_scanned: 0
   closures_were_checked: 0
   earliest_issue_was_found: 1
-  events_were_scanned: 21050246612
+  events_were_scanned: 23202248604
   issues_were_scanned: 0
   labels_were_scanned: 0
   latest_issue_was_found: 48
-  merges_were_scanned: 0
+  merges_were_scanned: 140
   min_issue_was_found: 24
   min_pull_was_found: 0
   repository: 12589424
@@ -82335,10 +82244,10 @@
   _version: 0.19.9/0.60.2/0.17.17
   closures_were_checked: 0
   earliest_issue_was_found: 1
-  events_were_scanned: 21218868259
+  events_were_scanned: 29975344378
   labels_were_scanned: 0
   latest_issue_was_found: 40
-  merges_were_scanned: 0
+  merges_were_scanned: 100
   min_issue_was_found: 0
   min_pull_was_found: 0
   repository: 20635353
@@ -82352,11 +82261,11 @@
   assignees_were_scanned: 0
   closures_were_checked: 0
   earliest_issue_was_found: 1
-  events_were_scanned: 21191446853
+  events_were_scanned: 29972789042
   issues_were_scanned: 0
   labels_were_scanned: 0
   latest_issue_was_found: 71
-  merges_were_scanned: 0
+  merges_were_scanned: 163
   min_issue_was_found: 18
   min_pull_was_found: 0
   repository: 16403286
@@ -82370,11 +82279,11 @@
   assignees_were_scanned: 0
   closures_were_checked: 0
   earliest_issue_was_found: 1
-  events_were_scanned: 28208989883
+  events_were_scanned: 23203618553
   issues_were_scanned: 0
   labels_were_scanned: 0
   latest_issue_was_found: 365
-  merges_were_scanned: 0
+  merges_were_scanned: 513
   min_issue_was_found: 180
   min_pull_was_found: 0
   repository: 12587702
@@ -82388,11 +82297,11 @@
   assignees_were_scanned: 0
   closures_were_checked: 0
   earliest_issue_was_found: 1
-  events_were_scanned: 21220965834
+  events_were_scanned: 29935229171
   issues_were_scanned: 0
   labels_were_scanned: 0
   latest_issue_was_found: 460
-  merges_were_scanned: 0
+  merges_were_scanned: 594
   min_issue_was_found: 177
   min_pull_was_found: 0
   repository: 13717355
@@ -82406,7 +82315,7 @@
   assignees_were_scanned: 0
   closures_were_checked: 0
   earliest_issue_was_found: 116
-  events_were_scanned: 28240347155
+  events_were_scanned: 29969007178
   issues_were_scanned: 0
   labels_were_scanned: 0
   latest_issue_was_found: 224
@@ -82424,11 +82333,11 @@
   assignees_were_scanned: 0
   closures_were_checked: 0
   earliest_issue_was_found: 1
-  events_were_scanned: 21230026148
+  events_were_scanned: 22953838876
   issues_were_scanned: 0
   labels_were_scanned: 0
   latest_issue_was_found: 422
-  merges_were_scanned: 0
+  merges_were_scanned: 625
   min_issue_was_found: 90
   min_pull_was_found: 530
   repository: 12589687
@@ -82442,7 +82351,7 @@
   assignees_were_scanned: 0
   closures_were_checked: 0
   earliest_issue_was_found: 1
-  events_were_scanned: 28125488643
+  events_were_scanned: 29933845643
   issues_were_scanned: 0
   labels_were_scanned: 0
   latest_issue_was_found: 433
@@ -82460,11 +82369,11 @@
   assignees_were_scanned: 0
   closures_were_checked: 0
   earliest_issue_was_found: 1
-  events_were_scanned: 21090674190
+  events_were_scanned: 29961339006
   issues_were_scanned: 0
   labels_were_scanned: 0
   latest_issue_was_found: 135
-  merges_were_scanned: 0
+  merges_were_scanned: 256
   min_issue_was_found: 136
   min_pull_was_found: 0
   repository: 19194296
@@ -82478,7 +82387,7 @@
   assignees_were_scanned: 0
   closures_were_checked: 0
   earliest_issue_was_found: 1
-  events_were_scanned: 28194361179
+  events_were_scanned: 29947897478
   issues_were_scanned: 0
   labels_were_scanned: 0
   latest_issue_was_found: 486
@@ -82496,11 +82405,11 @@
   assignees_were_scanned: 0
   closures_were_checked: 0
   earliest_issue_was_found: 1
-  events_were_scanned: 21128371808
+  events_were_scanned: 29978143681
   issues_were_scanned: 0
   labels_were_scanned: 0
   latest_issue_was_found: 268
-  merges_were_scanned: 0
+  merges_were_scanned: 396
   min_issue_was_found: 13
   min_pull_was_found: 0
   repository: 23238769
@@ -82514,7 +82423,7 @@
   assignees_were_scanned: 0
   closures_were_checked: 0
   earliest_issue_was_found: 1
-  events_were_scanned: 27878537074
+  events_were_scanned: 29524192843
   issues_were_scanned: 0
   labels_were_scanned: 0
   latest_issue_was_found: 125
@@ -82532,11 +82441,11 @@
   assignees_were_scanned: 0
   closures_were_checked: 0
   earliest_issue_was_found: 1
-  events_were_scanned: 21092476076
+  events_were_scanned: 29968949593
   issues_were_scanned: 0
   labels_were_scanned: 0
   latest_issue_was_found: 71
-  merges_were_scanned: 0
+  merges_were_scanned: 177
   min_issue_was_found: 48
   min_pull_was_found: 0
   repository: 12591347
@@ -82547,14 +82456,14 @@
   _job: 29035274564
   _time: 2026-07-09 16:59:47.524231117 Z
   _version: 0.19.9/0.60.2/0.17.17
-  assignees_were_scanned: 1177
+  assignees_were_scanned: 1278
   closures_were_checked: 0
   earliest_issue_was_found: 1
-  events_were_scanned: 21092889444
+  events_were_scanned: 29978288051
   issues_were_scanned: 0
   labels_were_scanned: 0
   latest_issue_was_found: 1806
-  merges_were_scanned: 0
+  merges_were_scanned: 2029
   min_issue_was_found: 1039
   min_pull_was_found: 0
   repository: 14204295
@@ -82568,11 +82477,11 @@
   assignees_were_scanned: 0
   closures_were_checked: 0
   earliest_issue_was_found: 1
-  events_were_scanned: 21194307503
+  events_were_scanned: 29975137806
   issues_were_scanned: 0
   labels_were_scanned: 0
   latest_issue_was_found: 98
-  merges_were_scanned: 0
+  merges_were_scanned: 171
   min_issue_was_found: 0
   min_pull_was_found: 0
   repository: 25780072
@@ -82586,11 +82495,11 @@
   assignees_were_scanned: 0
   closures_were_checked: 0
   earliest_issue_was_found: 1
-  events_were_scanned: 28128562842
+  events_were_scanned: 29972069359
   issues_were_scanned: 0
   labels_were_scanned: 0
   latest_issue_was_found: 691
-  merges_were_scanned: 0
+  merges_were_scanned: 935
   min_issue_was_found: 146
   min_pull_was_found: 0
   repository: 12590813
@@ -189949,7 +189858,7 @@
   total_releases_published: 2
   total_reviews_submitted: 42
   what: quantity-of-deliverables
-  when: 2026-11-19 22:22:17.947451352 Z
+  when: &2692 2026-11-19 22:22:17.947451352 Z
 - _id: 783119
   _job: 110292
   _time: 2026-11-19 22:33:02.297550154 Z
@@ -196726,27 +196635,6 @@
   when: 2026-11-13 11:40:56.000000000 Z
   where: github
   who: 526301
-- _id: 783537
-  _job: 111115
-  _time: 2026-11-23 04:04:14.042924776 Z
-  _version: 0.19.16/0.61.1/0.17.23
-  analyzers: 18
-  text: |-
-    The average reward per task (4.2 points) is decreasing (R=-0.14).
-    The average punishment per task (15.0 points) is staying still.
-    The average number of builds per week (2811.0) is increasing (R=0.72).
-    The average number of commits per week (101.8) is increasing (R=0.82).
-    The average bugs accepted per month (5.0) is decreasing (R=0.10).
-    The average monthly punishment (658 points) is decreasing (R=-0.33).
-    The average monthly wage (5.3 points) is decreasing (R=-0.65).
-    The average issue cycle time (1w) is staying still.
-    The average pull cycle time (1w1d) is increasing (R=0.16).
-    The average number of releases per month (3.1) is increasing (R=0.40).
-    The average monthly turnover (34.0 developers) is decreasing (R=-0.50).
-    The average weekly cost of HoC (0.57 points) is staying still.
-    The average monthly zents/points ratio (0.76) is decreasing (R=-0.74).
-  what: assessment
-  when: 2026-11-23 04:04:14.060811623 Z
 - _id: 783538
   _job: 111115
   _time: 2026-11-23 04:04:17.274508617 Z
@@ -200242,6 +200130,7 @@
   event_type: IssuesEvent
   issue: 209
   repository: 12590126
+  tombstone: 2026-11-25 17:41:18.749897533 Z
   what: issue-was-closed
   when: 2026-11-25 07:26:17.000000000 Z
   where: github
@@ -200273,17 +200162,6 @@
   when: 2026-11-25 05:58:03.000000000 Z
   where: github
   who: 526301
-- _id: 783721
-  _job: 45664784603
-  _time: 2026-11-25 17:32:32.244930010 Z
-  _version: 0.19.16/0.61.1/0.17.23
-  details: The issue jcabi/jcabi-aspects#209 has been opened earlier by @hdouss.
-  issue: 209
-  repository: 12590126
-  what: issue-was-opened
-  when: 2016-01-28 23:45:42.000000000 Z
-  where: github
-  who: 2956255
 - _id: 783722
   _job: 45664784603
   _time: 2026-11-25 17:32:33.882225645 Z
@@ -200315,6 +200193,7 @@
   issue: 488
   repository: 12590126
   review: 2026-11-11 03:47:30.000000000 Z
+  review_comments: 0
   succeeded_builds: 7
   suggestions: 0
   what: pull-was-merged
@@ -200338,6 +200217,7 @@
   hoc: 10
   issue: 131
   repository: 12591371
+  review_comments: 0
   succeeded_builds: 11
   suggestions: 0
   what: pull-was-merged
@@ -200351,3 +200231,3785 @@
   total_active_contributors: 7
   what: dimensions-of-terrain
   when: 2026-11-25 17:39:02.221308190 Z
+- _id: 783726
+  _job: 112199
+  _time: 2026-11-25 17:40:24.866318941 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  analyzers: 18
+  text: |-
+    The average reward per task (4.1 points) is staying still.
+    The average punishment per task (15.0 points) is staying still.
+    The average number of builds per week (2811.0) is increasing (R=0.72).
+    The average number of commits per week (101.8) is increasing (R=0.82).
+    The average bugs accepted per month (5.0) is decreasing (R=0.10).
+    The average monthly punishment (539 points) is increasing (R=0.70).
+    The average monthly wage (4.0 points) is staying still.
+    The average issue cycle time (2w) is increasing (R=0.24).
+    The average pull cycle time (1w) is increasing (R=0.16).
+    The average number of releases per month (3.1) is increasing (R=0.40).
+    The average monthly turnover (34.0 developers) is decreasing (R=-0.50).
+    The average weekly cost of HoC (0.57 points) is staying still.
+    The average monthly zents/points ratio (0.71) is decreasing (R=-0.74).
+  what: assessment
+  when: 2026-11-25 17:40:24.899602044 Z
+- _id: 783727
+  _job: 112199
+  _time: 2026-11-25 17:40:29.455038300 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  closer: 526301
+  details: 'In the repository #16312153, the user #9535667 submitted the issue #588
+    which was later closed by the user #526301 not becoming a bug or enhancement;
+    this means that the issue was not valid, maybe a duplicate or simply a mistake.'
+  issue: 588
+  repository: 16312153
+  what: dud-was-closed
+  when: *2691
+  where: github
+  who: 9535667
+- _id: 783728
+  _job: 49059347138
+  _time: 2026-12-13 03:02:32.467399651 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: update-uncovered-dependencies
+  details: The pull request jcabi/jcabi-mysql-maven-plugin#344 has been opened by
+    @yegor256.
+  event_id: 23228485814
+  event_type: PullRequestEvent
+  issue: 344
+  repository: 13359002
+  what: pull-was-opened
+  when: 2026-12-12 17:27:17.000000000 Z
+  where: github
+  who: 526301
+- _id: 783729
+  _job: 49059347138
+  _time: 2026-12-13 03:02:33.531192587 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 3
+  commits: 1
+  details: The pull request jcabi/jcabi-mysql-maven-plugin#342 has been reviewed by
+    @yegor256 with 2 HoC and 3 comments.
+  event_id: 23200081482
+  event_type: PullRequestReviewEvent
+  files: 1
+  hoc: 2
+  issue: 342
+  repository: 13359002
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-12-12 08:49:01.000000000 Z
+  where: github
+  who: 526301
+- _id: 783730
+  _job: 49059347138
+  _time: 2026-12-13 03:02:34.272144848 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/reviewdog-action-actionlint-1.x
+  details: The pull request jcabi/jcabi-mysql-maven-plugin#343 has been opened by
+    @renovate[bot].
+  event_id: 23191420298
+  event_type: PullRequestEvent
+  issue: 343
+  repository: 13359002
+  what: pull-was-opened
+  when: 2026-12-12 05:54:26.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783731
+  _job: 49059347138
+  _time: 2026-12-13 03:02:34.994283383 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/org.apache.maven-maven-plugin-api-3.x
+  details: The pull request jcabi/jcabi-mysql-maven-plugin#342 has been opened by
+    @renovate[bot].
+  event_id: 23181592248
+  event_type: PullRequestEvent
+  issue: 342
+  repository: 13359002
+  what: pull-was-opened
+  when: 2026-12-12 03:02:25.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783732
+  _job: 49059347138
+  _time: 2026-12-13 03:02:35.523573815 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/org.apache.maven-maven-core-3.x
+  details: The pull request jcabi/jcabi-mysql-maven-plugin#341 has been opened by
+    @renovate[bot].
+  event_id: 23181585819
+  event_type: PullRequestEvent
+  issue: 341
+  repository: 13359002
+  what: pull-was-opened
+  when: 2026-12-12 03:02:19.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783733
+  _job: 49059347138
+  _time: 2026-12-13 03:02:36.062809424 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 3
+  commits: 1
+  details: The pull request jcabi/jcabi-mysql-maven-plugin#340 has been reviewed by
+    @yegor256 with 2 HoC and 3 comments.
+  event_id: 23180839286
+  event_type: PullRequestReviewEvent
+  files: 1
+  hoc: 2
+  issue: 340
+  repository: 13359002
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-12-12 02:50:03.000000000 Z
+  where: github
+  who: 526301
+- _id: 783734
+  _job: 49059347138
+  _time: 2026-12-13 03:02:36.705203176 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/org.apache.maven-maven-artifact-3.x
+  details: The pull request jcabi/jcabi-mysql-maven-plugin#340 has been opened by
+    @renovate[bot].
+  event_id: 23173459527
+  event_type: PullRequestEvent
+  issue: 340
+  repository: 13359002
+  what: pull-was-opened
+  when: 2026-12-12 00:56:08.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783735
+  _job: 49059347138
+  _time: 2026-12-13 03:02:38.533866631 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 3
+  commits: 1
+  details: The pull request jcabi/jcabi-mysql-maven-plugin#339 has been reviewed by
+    @yegor256 with 2 HoC and 3 comments.
+  event_id: 22430688964
+  event_type: PullRequestReviewEvent
+  files: 1
+  hoc: 2
+  issue: 339
+  repository: 13359002
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-12-06 08:37:17.000000000 Z
+  where: github
+  who: 526301
+- _id: 783736
+  _job: 49059347138
+  _time: 2026-12-13 03:02:39.230410371 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/org.codehaus.plexus-plexus-utils-4.x
+  details: The pull request jcabi/jcabi-mysql-maven-plugin#339 has been opened by
+    @renovate[bot].
+  event_id: 22412558852
+  event_type: PullRequestEvent
+  issue: 339
+  repository: 13359002
+  what: pull-was-opened
+  when: 2026-12-06 01:46:39.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783737
+  _job: 49059347138
+  _time: 2026-12-13 03:02:39.613354516 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/org.codehaus.plexus-plexus-xml-4.x
+  details: The pull request jcabi/jcabi-mysql-maven-plugin#338 has been opened by
+    @renovate[bot].
+  event_id: 22412553569
+  event_type: PullRequestEvent
+  issue: 338
+  repository: 13359002
+  what: pull-was-opened
+  when: 2026-12-06 01:46:33.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783738
+  _job: 49059347138
+  _time: 2026-12-13 03:02:40.000459878 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/reviewdog-action-actionlint-1.x
+  details: The pull request jcabi/jcabi-mysql-maven-plugin#337 has been opened by
+    @renovate[bot].
+  event_id: 22186828200
+  event_type: PullRequestEvent
+  issue: 337
+  repository: 13359002
+  what: pull-was-opened
+  when: 2026-12-03 21:07:13.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783739
+  _job: 49059347138
+  _time: 2026-12-13 03:02:41.032599908 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 3
+  commits: 1
+  details: The pull request jcabi/jcabi-mysql-maven-plugin#336 has been reviewed by
+    @yegor256 with 2 HoC and 3 comments.
+  event_id: 21889802924
+  event_type: PullRequestReviewEvent
+  files: 1
+  hoc: 2
+  issue: 336
+  repository: 13359002
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-12-01 16:37:54.000000000 Z
+  where: github
+  who: 526301
+- _id: 783740
+  _job: 49059347138
+  _time: 2026-12-13 03:02:41.581943474 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/crate-ci-typos-1.x
+  details: The pull request jcabi/jcabi-mysql-maven-plugin#336 has been opened by
+    @renovate[bot].
+  event_id: 21854028479
+  event_type: PullRequestEvent
+  issue: 336
+  repository: 13359002
+  what: pull-was-opened
+  when: 2026-12-01 10:59:22.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783741
+  _job: 49059347138
+  _time: 2026-12-13 03:02:42.025945956 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 3
+  commits: 1
+  details: The pull request jcabi/jcabi-mysql-maven-plugin#335 has been reviewed by
+    @yegor256 with 8 HoC and 3 comments.
+  event_id: 21707315268
+  event_type: PullRequestReviewEvent
+  files: 4
+  hoc: 8
+  issue: 335
+  repository: 13359002
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-11-30 08:34:14.000000000 Z
+  where: github
+  who: 526301
+- _id: 783742
+  _job: 49059347138
+  _time: 2026-12-13 03:02:42.735852166 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/org.codehaus.mojo-build-helper-maven-plugin-3.x
+  details: The pull request jcabi/jcabi-mysql-maven-plugin#335 has been opened by
+    @renovate[bot].
+  event_id: 21696459714
+  event_type: PullRequestEvent
+  issue: 335
+  repository: 13359002
+  what: pull-was-opened
+  when: 2026-11-30 06:15:11.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783743
+  _job: 49059347138
+  _time: 2026-12-13 03:02:44.675584091 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 3
+  commits: 1
+  details: The pull request jcabi/jcabi-mysql-maven-plugin#334 has been reviewed by
+    @yegor256 with 2 HoC and 3 comments.
+  event_id: 21510147829
+  event_type: PullRequestReviewEvent
+  files: 1
+  hoc: 2
+  issue: 334
+  repository: 13359002
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-11-27 16:31:26.000000000 Z
+  where: github
+  who: 526301
+- _id: 783744
+  _job: 49059347138
+  _time: 2026-12-13 03:02:45.308040845 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/org.codehaus.plexus-plexus-utils-4.x
+  comments: 1
+  comments_appreciated: 0
+  comments_by_author: 0
+  comments_by_reviewers: 1
+  comments_resolved: 0
+  comments_to_code: 1
+  details: The pull request jcabi/jcabi-mysql-maven-plugin#306 has been closed by
+    @renovate[bot], with 2 HoC and 1 comments.
+  event_id: 21491464382
+  event_type: PullRequestEvent
+  failed_builds: 3
+  files: 1
+  hoc: 2
+  issue: 306
+  repository: 13359002
+  review: 2026-11-06 14:06:53.000000000 Z
+  succeeded_builds: 5
+  suggestions: 1
+  what: pull-was-closed
+  when: 2026-11-23 08:56:08.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783745
+  _job: 49059347138
+  _time: 2026-12-13 03:02:56.695731146 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/org.codehaus.plexus-plexus-xml-4.x
+  details: The pull request jcabi/jcabi-mysql-maven-plugin#334 has been opened by
+    @renovate[bot].
+  event_id: 21491457080
+  event_type: PullRequestEvent
+  issue: 334
+  repository: 13359002
+  what: pull-was-opened
+  when: 2026-11-27 13:01:25.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783746
+  _job: 49059347138
+  _time: 2026-12-13 03:02:59.676945176 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: update-jaxb-4.0.10
+  details: The pull request jcabi/jcabi-github#2046 has been opened by @yegor256.
+  event_id: 23217384398
+  event_type: PullRequestEvent
+  issue: 2046
+  repository: 14204295
+  what: pull-was-opened
+  when: 2026-12-12 14:21:37.000000000 Z
+  where: github
+  who: 526301
+- _id: 783747
+  _job: 49059347138
+  _time: 2026-12-13 03:03:00.121455126 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/reviewdog-action-actionlint-1.x
+  details: The pull request jcabi/jcabi-github#2045 has been opened by @renovate[bot].
+  event_id: 22127192935
+  event_type: PullRequestEvent
+  issue: 2045
+  repository: 14204295
+  what: pull-was-opened
+  when: 2026-12-03 11:40:27.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783748
+  _job: 49059347138
+  _time: 2026-12-13 03:03:00.534702469 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 1
+  commits: 1
+  details: The pull request jcabi/jcabi-github#2044 has been reviewed by @yegor256
+    with 16 HoC and 1 comments.
+  event_id: 21932203971
+  event_type: PullRequestReviewEvent
+  files: 2
+  hoc: 16
+  issue: 2044
+  repository: 14204295
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-12-01 23:13:08.000000000 Z
+  where: github
+  who: 526301
+- _id: 783749
+  _job: 49059347138
+  _time: 2026-12-13 03:03:01.562179112 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 1
+  commits: 2
+  details: The pull request jcabi/jcabi-github#2041 has been reviewed by @yegor256
+    with 237 HoC and 1 comments.
+  event_id: 21915019305
+  event_type: PullRequestReviewEvent
+  files: 10
+  hoc: 237
+  issue: 2041
+  repository: 14204295
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-12-01 20:23:20.000000000 Z
+  where: github
+  who: 526301
+- _id: 783750
+  _job: 49059347138
+  _time: 2026-12-13 03:03:02.252195468 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  details: The issue jcabi/jcabi-github#2043 has been opened by @amalsaidov.
+  event_id: 21885820217
+  event_type: IssuesEvent
+  issue: 2043
+  repository: 14204295
+  what: issue-was-opened
+  when: 2026-12-01 16:05:20.000000000 Z
+  where: github
+  who: 58995855
+- _id: 783751
+  _job: 49059347138
+  _time: 2026-12-13 03:03:02.760029879 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: 2043-release-id-reuse
+  details: The pull request jcabi/jcabi-github#2044 has been opened by @amalsaidov.
+  event_id: 21884547065
+  event_type: PullRequestEvent
+  issue: 2044
+  repository: 14204295
+  what: pull-was-opened
+  when: 2026-12-01 15:53:56.000000000 Z
+  where: github
+  who: 58995855
+- _id: 783752
+  _job: 49059347138
+  _time: 2026-12-13 03:03:03.231999639 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/crate-ci-typos-1.x
+  details: The pull request jcabi/jcabi-github#2042 has been opened by @renovate[bot].
+  event_id: 21842880750
+  event_type: PullRequestEvent
+  issue: 2042
+  repository: 14204295
+  what: pull-was-opened
+  when: 2026-12-01 09:06:36.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783753
+  _job: 49059347138
+  _time: 2026-12-13 03:03:03.843373672 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: '1731'
+  details: The pull request jcabi/jcabi-github#2041 has been opened by @officialasishkumar.
+  event_id: 21557427386
+  event_type: PullRequestEvent
+  issue: 2041
+  repository: 14204295
+  what: pull-was-opened
+  when: 2026-11-28 06:07:05.000000000 Z
+  where: github
+  who: 87874775
+- _id: 783754
+  _job: 49059347138
+  _time: 2026-12-13 03:03:04.376660413 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 0
+  commits: 1
+  details: The pull request jcabi/jcabi-github#2040 has been reviewed by @yegor256
+    with 45 HoC and 0 comments.
+  event_id: 21549670698
+  event_type: PullRequestReviewEvent
+  files: 2
+  hoc: 45
+  issue: 2040
+  repository: 14204295
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-11-28 03:06:22.000000000 Z
+  where: github
+  who: 526301
+- _id: 783755
+  _job: 49059347138
+  _time: 2026-12-13 03:03:05.599745494 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 0
+  commits: 1
+  details: The pull request jcabi/jcabi-github#2038 has been reviewed by @yegor256
+    with 19 HoC and 0 comments.
+  event_id: 21547183553
+  event_type: PullRequestReviewEvent
+  files: 1
+  hoc: 19
+  issue: 2038
+  repository: 14204295
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-11-28 02:17:05.000000000 Z
+  where: github
+  who: 526301
+- _id: 783756
+  _job: 49059347138
+  _time: 2026-12-13 03:03:06.831812762 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 0
+  commits: 1
+  details: The pull request jcabi/jcabi-github#2036 has been reviewed by @yegor256
+    with 6 HoC and 0 comments.
+  event_id: 21526857378
+  event_type: PullRequestReviewEvent
+  files: 1
+  hoc: 6
+  issue: 2036
+  repository: 14204295
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-11-27 20:12:14.000000000 Z
+  where: github
+  who: 526301
+- _id: 783757
+  _job: 49059347138
+  _time: 2026-12-13 03:03:07.531822947 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: '2032'
+  details: The pull request jcabi/jcabi-github#2040 has been opened by @eazyhood.
+  event_id: 21390513307
+  event_type: PullRequestEvent
+  issue: 2040
+  repository: 14204295
+  what: pull-was-opened
+  when: 2026-11-26 14:16:41.000000000 Z
+  where: github
+  who: 209367218
+- _id: 783758
+  _job: 49059347138
+  _time: 2026-12-13 03:03:08.042790478 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: '1664'
+  details: The pull request jcabi/jcabi-github#2039 has been opened by @eazyhood.
+  event_id: 21390438069
+  event_type: PullRequestEvent
+  issue: 2039
+  repository: 14204295
+  what: pull-was-opened
+  when: 2026-11-26 14:15:55.000000000 Z
+  where: github
+  who: 209367218
+- _id: 783759
+  _job: 49059347138
+  _time: 2026-12-13 03:03:08.383960397 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: '1117'
+  details: The pull request jcabi/jcabi-github#2038 has been opened by @eazyhood.
+  event_id: 21390266927
+  event_type: PullRequestEvent
+  issue: 2038
+  repository: 14204295
+  what: pull-was-opened
+  when: 2026-11-26 14:14:14.000000000 Z
+  where: github
+  who: 209367218
+- _id: 783760
+  _job: 49059347138
+  _time: 2026-12-13 03:03:08.763106148 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: '1092'
+  details: The pull request jcabi/jcabi-github#2037 has been opened by @eazyhood.
+  event_id: 21390246743
+  event_type: PullRequestEvent
+  issue: 2037
+  repository: 14204295
+  what: pull-was-opened
+  when: 2026-11-26 14:14:01.000000000 Z
+  where: github
+  who: 209367218
+- _id: 783761
+  _job: 49059347138
+  _time: 2026-12-13 03:03:09.076485443 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: '1935'
+  details: The pull request jcabi/jcabi-github#2036 has been opened by @eazyhood.
+  event_id: 21388811846
+  event_type: PullRequestEvent
+  issue: 2036
+  repository: 14204295
+  what: pull-was-opened
+  when: 2026-11-26 13:59:16.000000000 Z
+  where: github
+  who: 209367218
+- _id: 783762
+  _job: 49059347138
+  _time: 2026-12-13 03:03:10.858332436 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: update-dependencies
+  details: The pull request jcabi/jcabi-odesk#86 has been opened by @yegor256.
+  event_id: 21885570239
+  event_type: PullRequestEvent
+  issue: 86
+  repository: 15208785
+  what: pull-was-opened
+  when: 2026-12-01 16:03:03.000000000 Z
+  where: github
+  who: 526301
+- _id: 783763
+  _job: 49059347138
+  _time: 2026-12-13 03:03:11.330882574 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/crate-ci-typos-1.x
+  details: The pull request jcabi/jcabi-odesk#85 has been opened by @renovate[bot].
+  event_id: 21840740149
+  event_type: PullRequestEvent
+  issue: 85
+  repository: 15208785
+  what: pull-was-opened
+  when: 2026-12-01 08:44:32.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783764
+  _job: 49059347138
+  _time: 2026-12-13 03:03:15.170725685 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: chore/dependency-updates
+  details: The pull request jcabi/jcabi-maven-skin#180 has been opened by @yegor256.
+  event_id: 22283096256
+  event_type: PullRequestEvent
+  issue: 180
+  repository: 12591347
+  what: pull-was-opened
+  when: 2026-12-04 15:36:03.000000000 Z
+  where: github
+  who: 526301
+- _id: 783765
+  _job: 49059347138
+  _time: 2026-12-13 03:03:15.515877325 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/reviewdog-action-actionlint-1.x
+  details: The pull request jcabi/jcabi-maven-skin#179 has been opened by @renovate[bot].
+  event_id: 22164699704
+  event_type: PullRequestEvent
+  issue: 179
+  repository: 12591347
+  what: pull-was-opened
+  when: 2026-12-03 17:38:32.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783766
+  _job: 49059347138
+  _time: 2026-12-13 03:03:18.606522837 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 3
+  commits: 1
+  details: The pull request jcabi/jcabi-maven-skin#178 has been reviewed by @yegor256
+    with 2 HoC and 3 comments.
+  event_id: 21978829616
+  event_type: PullRequestReviewEvent
+  files: 1
+  hoc: 2
+  issue: 178
+  repository: 12591347
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-12-02 08:43:19.000000000 Z
+  where: github
+  who: 526301
+- _id: 783767
+  _job: 49059347138
+  _time: 2026-12-13 03:03:19.116270432 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/actions-setup-node-7.x
+  details: The pull request jcabi/jcabi-maven-skin#178 has been opened by @renovate[bot].
+  event_id: 21963008596
+  event_type: PullRequestEvent
+  issue: 178
+  repository: 12591347
+  what: pull-was-opened
+  when: 2026-12-02 05:36:46.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783768
+  _job: 49059347138
+  _time: 2026-12-13 03:03:19.882845472 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/crate-ci-typos-1.x
+  details: The pull request jcabi/jcabi-maven-skin#177 has been opened by @renovate[bot].
+  event_id: 21867238392
+  event_type: PullRequestEvent
+  issue: 177
+  repository: 12591347
+  what: pull-was-opened
+  when: 2026-12-01 13:13:48.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783769
+  _job: 49059347138
+  _time: 2026-12-13 03:03:20.793587039 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 0
+  commits: 1
+  details: The pull request jcabi/jcabi-maven-skin#176 has been reviewed by @yegor256
+    with 22 HoC and 0 comments.
+  event_id: 21535484491
+  event_type: PullRequestReviewEvent
+  files: 4
+  hoc: 22
+  issue: 176
+  repository: 12591347
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-11-27 22:26:53.000000000 Z
+  where: github
+  who: 526301
+- _id: 783770
+  _job: 49059347138
+  _time: 2026-12-13 03:03:21.721069809 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: '175'
+  details: The pull request jcabi/jcabi-maven-skin#176 has been opened by @eazyhood.
+  event_id: 21388827598
+  event_type: PullRequestEvent
+  issue: 176
+  repository: 12591347
+  what: pull-was-opened
+  when: 2026-11-26 13:59:23.000000000 Z
+  where: github
+  who: 209367218
+- _id: 783771
+  _job: 49059347138
+  _time: 2026-12-13 03:03:24.119168327 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: chore/update-dependencies
+  details: The pull request jcabi/jcabi-beanstalk-maven-plugin#138 has been opened
+    by @yegor256.
+  event_id: 23210551206
+  event_type: PullRequestEvent
+  issue: 138
+  repository: 12591371
+  what: pull-was-opened
+  when: 2026-12-12 12:16:20.000000000 Z
+  where: github
+  who: 526301
+- _id: 783772
+  _job: 49059347138
+  _time: 2026-12-13 03:03:26.091653703 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 1
+  commits: 1
+  details: The pull request jcabi/jcabi-beanstalk-maven-plugin#137 has been reviewed
+    by @yegor256 with 52 HoC and 1 comments.
+  event_id: 21925013000
+  event_type: PullRequestReviewEvent
+  files: 3
+  hoc: 52
+  issue: 137
+  repository: 12591371
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-12-01 21:58:49.000000000 Z
+  where: github
+  who: 526301
+- _id: 783773
+  _job: 49059347138
+  _time: 2026-12-13 03:03:26.978973545 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: fix/132-ebextensions-config-suffix
+  details: The pull request jcabi/jcabi-beanstalk-maven-plugin#137 has been opened
+    by @amalsaidov.
+  event_id: 21856732709
+  event_type: PullRequestEvent
+  issue: 137
+  repository: 12591371
+  what: pull-was-opened
+  when: 2026-12-01 11:26:57.000000000 Z
+  where: github
+  who: 58995855
+- _id: 783774
+  _job: 49059347138
+  _time: 2026-12-13 03:03:27.783797172 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 3
+  commits: 1
+  details: The pull request jcabi/jcabi-beanstalk-maven-plugin#136 has been reviewed
+    by @yegor256 with 2 HoC and 3 comments.
+  event_id: 21840920714
+  event_type: PullRequestReviewEvent
+  files: 1
+  hoc: 2
+  issue: 136
+  repository: 12591371
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-12-01 08:46:31.000000000 Z
+  where: github
+  who: 526301
+- _id: 783775
+  _job: 49059347138
+  _time: 2026-12-13 03:03:28.483175529 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/crate-ci-typos-1.x
+  details: The pull request jcabi/jcabi-beanstalk-maven-plugin#136 has been opened
+    by @renovate[bot].
+  event_id: 21820368724
+  event_type: PullRequestEvent
+  issue: 136
+  repository: 12591371
+  what: pull-was-opened
+  when: 2026-12-01 04:30:00.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783776
+  _job: 49059347138
+  _time: 2026-12-13 03:03:28.825587984 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  details: The issue jcabi/jcabi-beanstalk-maven-plugin#135 has been opened by @yegor256.
+  event_id: 21558987419
+  event_type: IssuesEvent
+  issue: 135
+  repository: 12591371
+  what: issue-was-opened
+  when: 2026-11-28 06:42:10.000000000 Z
+  where: github
+  who: 526301
+- _id: 783777
+  _job: 49059347138
+  _time: 2026-12-13 03:03:29.111254135 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 0
+  commits: 2
+  details: The pull request jcabi/jcabi-beanstalk-maven-plugin#133 has been reviewed
+    by @yegor256 with 45 HoC and 0 comments.
+  event_id: 21543927614
+  event_type: PullRequestReviewEvent
+  files: 2
+  hoc: 45
+  issue: 133
+  repository: 12591371
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-11-28 01:04:08.000000000 Z
+  where: github
+  who: 526301
+- _id: 783778
+  _job: 49059347138
+  _time: 2026-12-13 03:03:29.784807774 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: deps/refresh-dependencies
+  details: The pull request jcabi/jcabi-beanstalk-maven-plugin#134 has been opened
+    by @yegor256.
+  event_id: 21527092613
+  event_type: PullRequestEvent
+  issue: 134
+  repository: 12591371
+  what: pull-was-opened
+  when: 2026-11-27 20:15:36.000000000 Z
+  where: github
+  who: 526301
+- _id: 783779
+  _job: 49059347138
+  _time: 2026-12-13 03:03:31.957791960 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: '130'
+  details: The pull request jcabi/jcabi-beanstalk-maven-plugin#133 has been opened
+    by @eazyhood.
+  event_id: 21389809080
+  event_type: PullRequestEvent
+  issue: 133
+  repository: 12591371
+  what: pull-was-opened
+  when: 2026-11-26 14:09:30.000000000 Z
+  where: github
+  who: 209367218
+- _id: 783780
+  _job: 49059347138
+  _time: 2026-12-13 03:03:32.306623131 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  details: The issue jcabi/jcabi-beanstalk-maven-plugin#132 has been opened by @yegor256.
+  event_id: 21366882441
+  event_type: IssuesEvent
+  issue: 132
+  repository: 12591371
+  what: issue-was-opened
+  when: 2026-11-26 10:02:55.000000000 Z
+  where: github
+  who: 526301
+- _id: 783781
+  _job: 49059347138
+  _time: 2026-12-13 03:03:33.483420162 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 3
+  commits: 1
+  details: The pull request jcabi/jcabi-beanstalk-maven-plugin#128 has been reviewed
+    by @yegor256 with 2 HoC and 3 comments.
+  event_id: 21333847091
+  event_type: PullRequestReviewEvent
+  files: 1
+  hoc: 2
+  issue: 128
+  repository: 12591371
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-11-26 02:26:49.000000000 Z
+  where: github
+  who: 526301
+- _id: 783782
+  _job: 49059347138
+  _time: 2026-12-13 03:03:35.864790164 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: chore/ci-maven-3.10.3
+  details: The pull request jcabi/jcabi-latex-maven-plugin#108 has been opened by
+    @yegor256.
+  event_id: 23217097937
+  event_type: PullRequestEvent
+  issue: 108
+  repository: 20635353
+  what: pull-was-opened
+  when: 2026-12-12 14:16:28.000000000 Z
+  where: github
+  who: 526301
+- _id: 783783
+  _job: 49059347138
+  _time: 2026-12-13 03:03:36.495876485 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 3
+  commits: 1
+  details: The pull request jcabi/jcabi-latex-maven-plugin#107 has been reviewed by
+    @yegor256 with 2 HoC and 3 comments.
+  event_id: 23198977662
+  event_type: PullRequestReviewEvent
+  files: 1
+  hoc: 2
+  issue: 107
+  repository: 20635353
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-12-12 08:26:39.000000000 Z
+  where: github
+  who: 526301
+- _id: 783784
+  _job: 49059347138
+  _time: 2026-12-13 03:03:37.035880359 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/reviewdog-action-actionlint-1.x
+  details: The pull request jcabi/jcabi-latex-maven-plugin#107 has been opened by
+    @renovate[bot].
+  event_id: 23191375394
+  event_type: PullRequestEvent
+  issue: 107
+  repository: 20635353
+  what: pull-was-opened
+  when: 2026-12-12 05:53:31.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783785
+  _job: 49059347138
+  _time: 2026-12-13 03:03:39.060056736 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 3
+  commits: 1
+  details: The pull request jcabi/jcabi-latex-maven-plugin#106 has been reviewed by
+    @yegor256 with 2 HoC and 3 comments.
+  event_id: 22490876583
+  event_type: PullRequestReviewEvent
+  files: 1
+  hoc: 2
+  issue: 106
+  repository: 20635353
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-12-07 02:26:50.000000000 Z
+  where: github
+  who: 526301
+- _id: 783786
+  _job: 49059347138
+  _time: 2026-12-13 03:03:40.098842512 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/byte-buddy.version
+  details: The pull request jcabi/jcabi-latex-maven-plugin#106 has been opened by
+    @renovate[bot].
+  event_id: 22473276255
+  event_type: PullRequestEvent
+  issue: 106
+  repository: 20635353
+  what: pull-was-opened
+  when: 2026-12-06 21:33:40.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783787
+  _job: 49059347138
+  _time: 2026-12-13 03:03:42.050882334 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 3
+  commits: 1
+  details: The pull request jcabi/jcabi-latex-maven-plugin#105 has been reviewed by
+    @yegor256 with 2 HoC and 3 comments.
+  event_id: 22430537486
+  event_type: PullRequestReviewEvent
+  files: 1
+  hoc: 2
+  issue: 105
+  repository: 20635353
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-12-06 08:33:59.000000000 Z
+  where: github
+  who: 526301
+- _id: 783788
+  _job: 49059347138
+  _time: 2026-12-13 03:03:42.791673462 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/org.codehaus.mojo-buildnumber-maven-plugin-3.x
+  details: The pull request jcabi/jcabi-latex-maven-plugin#105 has been opened by
+    @renovate[bot].
+  event_id: 22420878396
+  event_type: PullRequestEvent
+  issue: 105
+  repository: 20635353
+  what: pull-was-opened
+  when: 2026-12-06 04:53:05.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783789
+  _job: 49059347138
+  _time: 2026-12-13 03:03:43.363578257 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/reviewdog-action-actionlint-1.x
+  details: The pull request jcabi/jcabi-latex-maven-plugin#104 has been opened by
+    @renovate[bot].
+  event_id: 22397851892
+  event_type: PullRequestEvent
+  issue: 104
+  repository: 20635353
+  what: pull-was-opened
+  when: 2026-12-05 20:55:34.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783790
+  _job: 49059347138
+  _time: 2026-12-13 03:03:43.748897649 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/crate-ci-typos-1.x
+  details: The pull request jcabi/jcabi-latex-maven-plugin#103 has been opened by
+    @renovate[bot].
+  event_id: 22397846388
+  event_type: PullRequestEvent
+  issue: 103
+  repository: 20635353
+  what: pull-was-opened
+  when: 2026-12-05 20:55:28.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783791
+  _job: 49059347138
+  _time: 2026-12-13 03:03:44.852098242 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 0
+  commits: 1
+  details: The pull request jcabi/jcabi-latex-maven-plugin#101 has been reviewed by
+    @yegor256 with 54 HoC and 0 comments.
+  event_id: 21481187485
+  event_type: PullRequestReviewEvent
+  files: 2
+  hoc: 54
+  issue: 101
+  repository: 20635353
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-11-27 10:59:55.000000000 Z
+  where: github
+  who: 526301
+- _id: 783792
+  _job: 49059347138
+  _time: 2026-12-13 03:03:45.884941437 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 3
+  commits: 1
+  details: The pull request jcabi/jcabi-latex-maven-plugin#102 has been reviewed by
+    @yegor256 with 2 HoC and 3 comments.
+  event_id: 21446549369
+  event_type: PullRequestReviewEvent
+  files: 1
+  hoc: 2
+  issue: 102
+  repository: 20635353
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-11-27 02:43:18.000000000 Z
+  where: github
+  who: 526301
+- _id: 783793
+  _job: 49059347138
+  _time: 2026-12-13 03:03:46.348139290 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/mockito-monorepo
+  details: The pull request jcabi/jcabi-latex-maven-plugin#102 has been opened by
+    @renovate[bot].
+  event_id: 21438609114
+  event_type: PullRequestEvent
+  issue: 102
+  repository: 20635353
+  what: pull-was-opened
+  when: 2026-11-27 00:24:07.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783794
+  _job: 49059347138
+  _time: 2026-12-13 03:03:46.589043579 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: '98'
+  details: The pull request jcabi/jcabi-latex-maven-plugin#101 has been opened by
+    @eazyhood.
+  event_id: 21390490912
+  event_type: PullRequestEvent
+  issue: 101
+  repository: 20635353
+  what: pull-was-opened
+  when: 2026-11-26 14:16:27.000000000 Z
+  where: github
+  who: 209367218
+- _id: 783795
+  _job: 49059347138
+  _time: 2026-12-13 03:03:50.172835314 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 1
+  commits: 1
+  details: The pull request jcabi/jcabi-ssh#398 has been reviewed by @yegor256 with
+    2 HoC and 1 comments.
+  event_id: 23198880036
+  event_type: PullRequestReviewEvent
+  files: 1
+  hoc: 2
+  issue: 398
+  repository: 23238769
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-12-12 08:24:44.000000000 Z
+  where: github
+  who: 526301
+- _id: 783796
+  _job: 49059347138
+  _time: 2026-12-13 03:03:50.716932751 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/reviewdog-action-actionlint-1.x
+  details: The pull request jcabi/jcabi-ssh#398 has been opened by @renovate[bot].
+  event_id: 23191476865
+  event_type: PullRequestEvent
+  issue: 398
+  repository: 23238769
+  what: pull-was-opened
+  when: 2026-12-12 05:55:37.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783797
+  _job: 49059347138
+  _time: 2026-12-13 03:03:52.071560670 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/reviewdog-action-actionlint-1.x
+  details: The pull request jcabi/jcabi-ssh#397 has been opened by @renovate[bot].
+  event_id: 22166429616
+  event_type: PullRequestEvent
+  issue: 397
+  repository: 23238769
+  what: pull-was-opened
+  when: 2026-12-03 17:54:23.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783798
+  _job: 49059347138
+  _time: 2026-12-13 03:03:52.396777138 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/com.github.mwiede-jsch-2.x
+  details: The pull request jcabi/jcabi-ssh#396 has been opened by @renovate[bot].
+  event_id: 22071870059
+  event_type: PullRequestEvent
+  issue: 396
+  repository: 23238769
+  what: pull-was-opened
+  when: 2026-12-03 00:54:11.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783799
+  _job: 49059347138
+  _time: 2026-12-13 03:03:52.865143000 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/crate-ci-typos-1.x
+  details: The pull request jcabi/jcabi-ssh#395 has been opened by @renovate[bot].
+  event_id: 21820963597
+  event_type: PullRequestEvent
+  issue: 395
+  repository: 23238769
+  what: pull-was-opened
+  when: 2026-12-01 04:38:08.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783800
+  _job: 49059347138
+  _time: 2026-12-13 03:03:57.615526931 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 3
+  commits: 1
+  details: The pull request jcabi/jcabi-simpledb#421 has been reviewed by @yegor256
+    with 2 HoC and 3 comments.
+  event_id: 23200106357
+  event_type: PullRequestReviewEvent
+  files: 1
+  hoc: 2
+  issue: 421
+  repository: 13624455
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-12-12 08:49:31.000000000 Z
+  where: github
+  who: 526301
+- _id: 783801
+  _job: 49059347138
+  _time: 2026-12-13 03:03:58.425702482 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/reviewdog-action-actionlint-1.x
+  details: The pull request jcabi/jcabi-simpledb#421 has been opened by @renovate[bot].
+  event_id: 23191609350
+  event_type: PullRequestEvent
+  issue: 421
+  repository: 13624455
+  what: pull-was-opened
+  when: 2026-12-12 05:58:17.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783802
+  _job: 49059347138
+  _time: 2026-12-13 03:03:59.508465261 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/reviewdog-action-actionlint-1.x
+  details: The pull request jcabi/jcabi-simpledb#420 has been opened by @renovate[bot].
+  event_id: 22166281751
+  event_type: PullRequestEvent
+  issue: 420
+  repository: 13624455
+  what: pull-was-opened
+  when: 2026-12-03 17:53:02.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783803
+  _job: 49059347138
+  _time: 2026-12-13 03:04:01.078294567 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 3
+  commits: 1
+  details: The pull request jcabi/jcabi-simpledb#419 has been reviewed by @yegor256
+    with 2 HoC and 3 comments.
+  event_id: 21891339839
+  event_type: PullRequestReviewEvent
+  files: 1
+  hoc: 2
+  issue: 419
+  repository: 13624455
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-12-01 16:50:51.000000000 Z
+  where: github
+  who: 526301
+- _id: 783804
+  _job: 49059347138
+  _time: 2026-12-13 03:04:01.724838009 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/crate-ci-typos-1.x
+  details: The pull request jcabi/jcabi-simpledb#419 has been opened by @renovate[bot].
+  event_id: 21884059558
+  event_type: PullRequestEvent
+  issue: 419
+  repository: 13624455
+  what: pull-was-opened
+  when: 2026-12-01 15:49:39.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783805
+  _job: 49059347138
+  _time: 2026-12-13 03:04:02.395791442 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: chore/typos-1.53.0
+  details: The pull request jcabi/jcabi-simpledb#418 has been opened by @yegor256.
+  event_id: 21883958138
+  event_type: PullRequestEvent
+  issue: 418
+  repository: 13624455
+  what: pull-was-opened
+  when: 2026-12-01 15:48:46.000000000 Z
+  where: github
+  who: 526301
+- _id: 783806
+  _job: 49059347138
+  _time: 2026-12-13 03:04:05.887085451 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 3
+  commits: 1
+  details: The pull request jcabi/jcabi-immutable#166 has been reviewed by @yegor256
+    with 2 HoC and 3 comments.
+  event_id: 23200837313
+  event_type: PullRequestReviewEvent
+  files: 1
+  hoc: 2
+  issue: 166
+  repository: 16403286
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-12-12 09:04:22.000000000 Z
+  where: github
+  who: 526301
+- _id: 783807
+  _job: 49059347138
+  _time: 2026-12-13 03:04:06.497126983 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/reviewdog-action-actionlint-1.x
+  details: The pull request jcabi/jcabi-immutable#166 has been opened by @renovate[bot].
+  event_id: 23190791288
+  event_type: PullRequestEvent
+  issue: 166
+  repository: 16403286
+  what: pull-was-opened
+  when: 2026-12-12 05:42:16.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783808
+  _job: 49059347138
+  _time: 2026-12-13 03:04:07.080625780 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  details: The issue jcabi/jcabi-immutable#165 has been opened by @yegor256.
+  event_id: 22291595980
+  event_type: IssuesEvent
+  issue: 165
+  repository: 16403286
+  what: issue-was-opened
+  when: 2026-12-04 16:55:31.000000000 Z
+  where: github
+  who: 526301
+- _id: 783809
+  _job: 49059347138
+  _time: 2026-12-13 03:04:07.533706287 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/reviewdog-action-actionlint-1.x
+  details: The pull request jcabi/jcabi-immutable#164 has been opened by @renovate[bot].
+  event_id: 22135904146
+  event_type: PullRequestEvent
+  issue: 164
+  repository: 16403286
+  what: pull-was-opened
+  when: 2026-12-03 13:13:06.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783810
+  _job: 49059347138
+  _time: 2026-12-13 03:04:08.087284360 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  details: The issue jcabi/jcabi-immutable#131 has been closed by @yegor256.
+  event_id: 21921981901
+  event_type: IssuesEvent
+  issue: 131
+  repository: 16403286
+  what: issue-was-closed
+  when: 2026-12-01 21:29:19.000000000 Z
+  where: github
+  who: 526301
+- _id: 783811
+  _job: 49059347138
+  _time: 2026-12-13 03:04:08.629452365 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/crate-ci-typos-1.x
+  details: The pull request jcabi/jcabi-immutable#163 has been opened by @renovate[bot].
+  event_id: 21852527758
+  event_type: PullRequestEvent
+  issue: 163
+  repository: 16403286
+  what: pull-was-opened
+  when: 2026-12-01 10:44:16.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783812
+  _job: 49059347138
+  _time: 2026-12-13 03:04:18.338093640 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: update-dependencies
+  details: The pull request jcabi/jcabi-dynamodb-maven-plugin#391 has been opened
+    by @yegor256.
+  event_id: 23212619601
+  event_type: PullRequestEvent
+  issue: 391
+  repository: 12947626
+  what: pull-was-opened
+  when: 2026-12-12 12:55:08.000000000 Z
+  where: github
+  who: 526301
+- _id: 783813
+  _job: 49059347138
+  _time: 2026-12-13 03:04:19.355968891 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 3
+  commits: 1
+  details: The pull request jcabi/jcabi-dynamodb-maven-plugin#390 has been reviewed
+    by @yegor256 with 2 HoC and 3 comments.
+  event_id: 23200678806
+  event_type: PullRequestReviewEvent
+  files: 1
+  hoc: 2
+  issue: 390
+  repository: 12947626
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-12-12 09:01:18.000000000 Z
+  where: github
+  who: 526301
+- _id: 783814
+  _job: 49059347138
+  _time: 2026-12-13 03:04:19.881823259 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/reviewdog-action-actionlint-1.x
+  details: The pull request jcabi/jcabi-dynamodb-maven-plugin#390 has been opened
+    by @renovate[bot].
+  event_id: 23196519329
+  event_type: PullRequestEvent
+  issue: 390
+  repository: 12947626
+  what: pull-was-opened
+  when: 2026-12-12 07:37:08.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783815
+  _job: 49059347138
+  _time: 2026-12-13 03:04:20.777717941 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 3
+  commits: 1
+  details: The pull request jcabi/jcabi-dynamodb-maven-plugin#386 has been reviewed
+    by @yegor256 with 2 HoC and 3 comments.
+  event_id: 23180901498
+  event_type: PullRequestReviewEvent
+  files: 1
+  hoc: 2
+  issue: 386
+  repository: 12947626
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-12-12 02:51:04.000000000 Z
+  where: github
+  who: 526301
+- _id: 783816
+  _job: 49059347138
+  _time: 2026-12-13 03:04:21.340239799 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/org.apache.maven-maven-plugin-api-3.x
+  details: The pull request jcabi/jcabi-dynamodb-maven-plugin#389 has been opened
+    by @renovate[bot].
+  event_id: 23179510558
+  event_type: PullRequestEvent
+  issue: 389
+  repository: 12947626
+  what: pull-was-opened
+  when: 2026-12-12 02:28:49.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783817
+  _job: 49059347138
+  _time: 2026-12-13 03:04:21.797164414 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/org.apache.maven-maven-core-3.x
+  details: The pull request jcabi/jcabi-dynamodb-maven-plugin#388 has been opened
+    by @renovate[bot].
+  event_id: 23179501628
+  event_type: PullRequestEvent
+  issue: 388
+  repository: 12947626
+  what: pull-was-opened
+  when: 2026-12-12 02:28:40.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783818
+  _job: 49059347138
+  _time: 2026-12-13 03:04:22.134485515 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/org.apache.maven-maven-artifact-3.x
+  details: The pull request jcabi/jcabi-dynamodb-maven-plugin#387 has been opened
+    by @renovate[bot].
+  event_id: 23169515637
+  event_type: PullRequestEvent
+  issue: 387
+  repository: 12947626
+  what: pull-was-opened
+  when: 2026-12-12 00:02:36.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783819
+  _job: 49059347138
+  _time: 2026-12-13 03:04:22.470207438 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/org.codehaus.plexus-plexus-utils-4.x
+  details: The pull request jcabi/jcabi-dynamodb-maven-plugin#386 has been opened
+    by @renovate[bot].
+  event_id: 22409037433
+  event_type: PullRequestEvent
+  issue: 386
+  repository: 12947626
+  what: pull-was-opened
+  when: 2026-12-06 00:32:22.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783820
+  _job: 49059347138
+  _time: 2026-12-13 03:04:22.875701141 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/reviewdog-action-actionlint-1.x
+  details: The pull request jcabi/jcabi-dynamodb-maven-plugin#385 has been opened
+    by @renovate[bot].
+  event_id: 22161476934
+  event_type: PullRequestEvent
+  issue: 385
+  repository: 12947626
+  what: pull-was-opened
+  when: 2026-12-03 17:09:51.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783821
+  _job: 49059347138
+  _time: 2026-12-13 03:04:24.131866608 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 3
+  commits: 1
+  details: The pull request jcabi/jcabi-dynamodb-maven-plugin#384 has been reviewed
+    by @yegor256 with 2 HoC and 3 comments.
+  event_id: 21842770707
+  event_type: PullRequestReviewEvent
+  files: 1
+  hoc: 2
+  issue: 384
+  repository: 12947626
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-12-01 09:05:32.000000000 Z
+  where: github
+  who: 526301
+- _id: 783822
+  _job: 49059347138
+  _time: 2026-12-13 03:04:24.892903241 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/crate-ci-typos-1.x
+  details: The pull request jcabi/jcabi-dynamodb-maven-plugin#384 has been opened
+    by @renovate[bot].
+  event_id: 21820247605
+  event_type: PullRequestEvent
+  issue: 384
+  repository: 12947626
+  what: pull-was-opened
+  when: 2026-12-01 04:28:24.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783823
+  _job: 49059347138
+  _time: 2026-12-13 03:04:26.668075076 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 3
+  commits: 1
+  details: The pull request jcabi/jcabi-dynamodb-maven-plugin#383 has been reviewed
+    by @yegor256 with 8 HoC and 3 comments.
+  event_id: 21754753310
+  event_type: PullRequestReviewEvent
+  files: 4
+  hoc: 8
+  issue: 383
+  repository: 12947626
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-11-30 16:34:51.000000000 Z
+  where: github
+  who: 526301
+- _id: 783824
+  _job: 49059347138
+  _time: 2026-12-13 03:04:27.320751881 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/org.codehaus.mojo-build-helper-maven-plugin-3.x
+  details: The pull request jcabi/jcabi-dynamodb-maven-plugin#383 has been opened
+    by @renovate[bot].
+  event_id: 21714921986
+  event_type: PullRequestEvent
+  issue: 383
+  repository: 12947626
+  what: pull-was-opened
+  when: 2026-11-30 09:56:23.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783825
+  _job: 49059347138
+  _time: 2026-12-13 03:04:28.424844151 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 0
+  commits: 1
+  details: The pull request jcabi/jcabi-dynamodb-maven-plugin#382 has been reviewed
+    by @yegor256 with 60 HoC and 0 comments.
+  event_id: 21486916655
+  event_type: PullRequestReviewEvent
+  files: 2
+  hoc: 60
+  issue: 382
+  repository: 12947626
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-11-27 12:08:22.000000000 Z
+  where: github
+  who: 526301
+- _id: 783826
+  _job: 49059347138
+  _time: 2026-12-13 03:04:29.316873862 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: '358'
+  details: The pull request jcabi/jcabi-dynamodb-maven-plugin#382 has been opened
+    by @eazyhood.
+  event_id: 21390483663
+  event_type: PullRequestEvent
+  issue: 382
+  repository: 12947626
+  what: pull-was-opened
+  when: 2026-11-26 14:16:24.000000000 Z
+  where: github
+  who: 209367218
+- _id: 783827
+  _job: 49059347138
+  _time: 2026-12-13 03:04:31.259807594 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/reviewdog-action-actionlint-1.x
+  details: The pull request jcabi/jcabi-xml#603 has been opened by @renovate[bot].
+  event_id: 23192565717
+  event_type: PullRequestEvent
+  issue: 603
+  repository: 13717355
+  what: pull-was-opened
+  when: 2026-12-12 06:17:00.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783828
+  _job: 49059347138
+  _time: 2026-12-13 03:04:32.917134088 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 3
+  commits: 1
+  details: The pull request jcabi/jcabi-xml#602 has been reviewed by @yegor256 with
+    2 HoC and 3 comments.
+  event_id: 22491106782
+  event_type: PullRequestReviewEvent
+  files: 1
+  hoc: 2
+  issue: 602
+  repository: 13717355
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-12-07 02:30:30.000000000 Z
+  where: github
+  who: 526301
+- _id: 783829
+  _job: 49059347138
+  _time: 2026-12-13 03:04:33.931554578 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  details: The issue jcabi/jcabi-xml#592 has been closed by @yegor256.
+  event_id: 22485457571
+  event_type: IssuesEvent
+  issue: 592
+  repository: 13717355
+  what: issue-was-closed
+  when: 2026-12-07 01:01:37.000000000 Z
+  where: github
+  who: 526301
+- _id: 783830
+  _job: 49059347138
+  _time: 2026-12-13 03:04:34.910234835 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/reviewdog-action-actionlint-1.x
+  details: The pull request jcabi/jcabi-xml#602 has been opened by @renovate[bot].
+  event_id: 22128175377
+  event_type: PullRequestEvent
+  issue: 602
+  repository: 13717355
+  what: pull-was-opened
+  when: 2026-12-03 11:51:00.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783831
+  _job: 49059347138
+  _time: 2026-12-13 03:04:37.476697777 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 3
+  commits: 1
+  details: The pull request jcabi/jcabi-xml#594 has been reviewed by @yegor256 with
+    2 HoC and 3 comments.
+  event_id: 22031786875
+  event_type: PullRequestReviewEvent
+  files: 1
+  hoc: 2
+  issue: 594
+  repository: 13717355
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-12-02 19:05:37.000000000 Z
+  where: github
+  who: 526301
+- _id: 783832
+  _job: 49059347138
+  _time: 2026-12-13 03:04:37.996939648 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/junit-framework-monorepo
+  comments: 0
+  comments_appreciated: 0
+  comments_by_author: 0
+  comments_by_reviewers: 0
+  comments_resolved: 0
+  comments_to_code: 0
+  details: The pull request jcabi/jcabi-xml#600 has been closed by @renovate[bot],
+    with 4 HoC and 0 comments.
+  event_id: 21997931623
+  event_type: PullRequestEvent
+  failed_builds: 6
+  files: 1
+  hoc: 4
+  issue: 600
+  repository: 13717355
+  succeeded_builds: 5
+  suggestions: 0
+  what: pull-was-closed
+  when: 2026-11-30 06:23:52.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783833
+  _job: 49059347138
+  _time: 2026-12-13 03:04:48.916254181 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/crate-ci-typos-1.x
+  details: The pull request jcabi/jcabi-xml#601 has been opened by @renovate[bot].
+  event_id: 21817910335
+  event_type: PullRequestEvent
+  issue: 601
+  repository: 13717355
+  what: pull-was-opened
+  when: 2026-12-01 03:53:24.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783834
+  _job: 49059347138
+  _time: 2026-12-13 03:04:49.350144251 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/junit-framework-monorepo
+  details: The pull request jcabi/jcabi-xml#600 has been opened by @renovate[bot].
+  event_id: 21697072597
+  event_type: PullRequestEvent
+  issue: 600
+  repository: 13717355
+  what: pull-was-opened
+  when: 2026-11-30 06:23:52.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783835
+  _job: 49059347138
+  _time: 2026-12-13 03:04:50.089371294 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 0
+  commits: 2
+  details: The pull request jcabi/jcabi-xml#599 has been reviewed by @yegor256 with
+    26 HoC and 0 comments.
+  event_id: 21543748230
+  event_type: PullRequestReviewEvent
+  files: 2
+  hoc: 26
+  issue: 599
+  repository: 13717355
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-11-28 01:00:36.000000000 Z
+  where: github
+  who: 526301
+- _id: 783836
+  _job: 49059347138
+  _time: 2026-12-13 03:04:50.818970600 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: '597'
+  details: The pull request jcabi/jcabi-xml#599 has been opened by @eazyhood.
+  event_id: 21388846326
+  event_type: PullRequestEvent
+  issue: 599
+  repository: 13717355
+  what: pull-was-opened
+  when: 2026-11-26 13:59:35.000000000 Z
+  where: github
+  who: 209367218
+- _id: 783837
+  _job: 49059347138
+  _time: 2026-12-13 03:04:56.587224940 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/reviewdog-action-actionlint-1.x
+  details: The pull request jcabi/jcabi-maven-slf4j#151 has been opened by @renovate[bot].
+  event_id: 23206033887
+  event_type: PullRequestEvent
+  issue: 151
+  repository: 12591339
+  what: pull-was-opened
+  when: 2026-12-12 10:47:54.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783838
+  _job: 49059347138
+  _time: 2026-12-13 03:04:57.530268819 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 3
+  commits: 1
+  details: The pull request jcabi/jcabi-maven-slf4j#150 has been reviewed by @yegor256
+    with 2 HoC and 3 comments.
+  event_id: 23180027478
+  event_type: PullRequestReviewEvent
+  files: 1
+  hoc: 2
+  issue: 150
+  repository: 12591339
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-12-12 02:37:11.000000000 Z
+  where: github
+  who: 526301
+- _id: 783839
+  _job: 49059347138
+  _time: 2026-12-13 03:04:58.253214706 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/org.apache.maven-maven-plugin-api-3.x
+  details: The pull request jcabi/jcabi-maven-slf4j#150 has been opened by @renovate[bot].
+  event_id: 23177556531
+  event_type: PullRequestEvent
+  issue: 150
+  repository: 12591339
+  what: pull-was-opened
+  when: 2026-12-12 01:57:37.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783840
+  _job: 49059347138
+  _time: 2026-12-13 03:04:58.600552820 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/reviewdog-action-actionlint-1.x
+  details: The pull request jcabi/jcabi-maven-slf4j#149 has been opened by @renovate[bot].
+  event_id: 22192676054
+  event_type: PullRequestEvent
+  issue: 149
+  repository: 12591339
+  what: pull-was-opened
+  when: 2026-12-03 22:04:49.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783841
+  _job: 49059347138
+  _time: 2026-12-13 03:04:59.520633134 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 3
+  commits: 1
+  details: The pull request jcabi/jcabi-maven-slf4j#148 has been reviewed by @yegor256
+    with 2 HoC and 3 comments.
+  event_id: 21890056346
+  event_type: PullRequestReviewEvent
+  files: 1
+  hoc: 2
+  issue: 148
+  repository: 12591339
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-12-01 16:40:02.000000000 Z
+  where: github
+  who: 526301
+- _id: 783842
+  _job: 49059347138
+  _time: 2026-12-13 03:04:59.974352600 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/crate-ci-typos-1.x
+  details: The pull request jcabi/jcabi-maven-slf4j#148 has been opened by @renovate[bot].
+  event_id: 21858000905
+  event_type: PullRequestEvent
+  issue: 148
+  repository: 12591339
+  what: pull-was-opened
+  when: 2026-12-01 11:40:10.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783843
+  _job: 49059347138
+  _time: 2026-12-13 03:05:01.197085045 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: '146'
+  details: The pull request jcabi/jcabi-maven-slf4j#147 has been opened by @eazyhood.
+  event_id: 21389890956
+  event_type: PullRequestEvent
+  issue: 147
+  repository: 12591339
+  what: pull-was-opened
+  when: 2026-11-26 14:10:20.000000000 Z
+  where: github
+  who: 209367218
+- _id: 783844
+  _job: 49059347138
+  _time: 2026-12-13 03:05:03.280534910 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  details: The issue jcabi/jcabi-dynamo#642 has been opened by @yegor256.
+  event_id: 22953838876
+  event_type: IssuesEvent
+  issue: 642
+  repository: 12589687
+  what: issue-was-opened
+  when: 2026-12-10 11:27:40.000000000 Z
+  where: github
+  who: 526301
+- _id: 783845
+  _job: 49059347138
+  _time: 2026-12-13 03:05:04.555069043 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  details: The issue jcabi/jcabi-dynamo#641 has been opened by @yegor256.
+  event_id: 22492988045
+  event_type: IssuesEvent
+  issue: 641
+  repository: 12589687
+  what: issue-was-opened
+  when: 2026-12-07 02:59:54.000000000 Z
+  where: github
+  who: 526301
+- _id: 783846
+  _job: 49059347138
+  _time: 2026-12-13 03:05:04.843743956 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 0
+  commits: 1
+  details: The pull request jcabi/jcabi-dynamo#640 has been reviewed by @yegor256
+    with 9 HoC and 0 comments.
+  event_id: 22490897200
+  event_type: PullRequestReviewEvent
+  files: 1
+  hoc: 9
+  issue: 640
+  repository: 12589687
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-12-07 02:27:08.000000000 Z
+  where: github
+  who: 526301
+- _id: 783847
+  _job: 49059347138
+  _time: 2026-12-13 03:05:05.813547038 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: align-slf4j-api
+  details: The pull request jcabi/jcabi-dynamo#640 has been opened by @amalsaidov.
+  event_id: 22408931321
+  event_type: PullRequestEvent
+  issue: 640
+  repository: 12589687
+  what: pull-was-opened
+  when: 2026-12-06 00:30:14.000000000 Z
+  where: github
+  who: 58995855
+- _id: 783848
+  _job: 49059347138
+  _time: 2026-12-13 03:05:06.509070606 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  details: The issue jcabi/jcabi-dynamo#639 has been opened by @yegor256.
+  event_id: 22288530857
+  event_type: IssuesEvent
+  issue: 639
+  repository: 12589687
+  what: issue-was-opened
+  when: 2026-12-04 16:27:19.000000000 Z
+  where: github
+  who: 526301
+- _id: 783849
+  _job: 49059347138
+  _time: 2026-12-13 03:05:06.915710002 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/reviewdog-action-actionlint-1.x
+  details: The pull request jcabi/jcabi-dynamo#638 has been opened by @renovate[bot].
+  event_id: 22128729073
+  event_type: PullRequestEvent
+  issue: 638
+  repository: 12589687
+  what: pull-was-opened
+  when: 2026-12-03 11:57:03.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783850
+  _job: 49059347138
+  _time: 2026-12-13 03:05:07.685336791 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 1
+  commits: 1
+  details: The pull request jcabi/jcabi-dynamo#636 has been reviewed by @yegor256
+    with 22 HoC and 1 comments.
+  event_id: 21923541312
+  event_type: PullRequestReviewEvent
+  files: 2
+  hoc: 22
+  issue: 636
+  repository: 12589687
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-12-01 21:44:20.000000000 Z
+  where: github
+  who: 526301
+- _id: 783851
+  _job: 49059347138
+  _time: 2026-12-13 03:05:09.117820650 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/crate-ci-typos-1.x
+  details: The pull request jcabi/jcabi-dynamo#637 has been opened by @renovate[bot].
+  event_id: 21853186099
+  event_type: PullRequestEvent
+  issue: 637
+  repository: 12589687
+  what: pull-was-opened
+  when: 2026-12-01 10:50:52.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783852
+  _job: 49059347138
+  _time: 2026-12-13 03:05:09.388623697 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: 633-neg-int
+  details: The pull request jcabi/jcabi-dynamo#636 has been opened by @amalsaidov.
+  event_id: 21739426193
+  event_type: PullRequestEvent
+  issue: 636
+  repository: 12589687
+  what: pull-was-opened
+  when: 2026-11-30 14:13:52.000000000 Z
+  where: github
+  who: 58995855
+- _id: 783853
+  _job: 49059347138
+  _time: 2026-12-13 03:05:09.632811013 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: fix-630-numeric-add
+  details: The pull request jcabi/jcabi-dynamo#635 has been opened by @amalsaidov.
+  event_id: 21738582785
+  event_type: PullRequestEvent
+  issue: 635
+  repository: 12589687
+  what: pull-was-opened
+  when: 2026-11-30 14:05:36.000000000 Z
+  where: github
+  who: 58995855
+- _id: 783854
+  _job: 49059347138
+  _time: 2026-12-13 03:05:09.978979743 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/org.codehaus.mojo-build-helper-maven-plugin-3.x
+  details: The pull request jcabi/jcabi-dynamo#634 has been opened by @renovate[bot].
+  event_id: 21692249500
+  event_type: PullRequestEvent
+  issue: 634
+  repository: 12589687
+  what: pull-was-opened
+  when: 2026-11-30 05:12:44.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783855
+  _job: 49059347138
+  _time: 2026-12-13 03:05:10.241770975 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  details: The issue jcabi/jcabi-dynamo#633 has been opened by @yegor256.
+  event_id: 21560479512
+  event_type: IssuesEvent
+  issue: 633
+  repository: 12589687
+  what: issue-was-opened
+  when: 2026-11-28 07:16:39.000000000 Z
+  where: github
+  who: 526301
+- _id: 783856
+  _job: 49059347138
+  _time: 2026-12-13 03:05:10.573310821 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 0
+  commits: 1
+  details: The pull request jcabi/jcabi-dynamo#632 has been reviewed by @yegor256
+    with 34 HoC and 0 comments.
+  event_id: 21538589426
+  event_type: PullRequestReviewEvent
+  files: 2
+  hoc: 34
+  issue: 632
+  repository: 12589687
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-11-27 23:20:24.000000000 Z
+  where: github
+  who: 526301
+- _id: 783857
+  _job: 49059347138
+  _time: 2026-12-13 03:05:11.401686503 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 0
+  commits: 1
+  details: The pull request jcabi/jcabi-dynamo#631 has been reviewed by @yegor256
+    with 34 HoC and 0 comments.
+  event_id: 21538237029
+  event_type: PullRequestReviewEvent
+  files: 2
+  hoc: 34
+  issue: 631
+  repository: 12589687
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-11-27 23:14:04.000000000 Z
+  where: github
+  who: 526301
+- _id: 783858
+  _job: 49059347138
+  _time: 2026-12-13 03:05:12.718640019 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: '629'
+  details: The pull request jcabi/jcabi-dynamo#632 has been opened by @eazyhood.
+  event_id: 21389032167
+  event_type: PullRequestEvent
+  issue: 632
+  repository: 12589687
+  what: pull-was-opened
+  when: 2026-11-26 14:01:32.000000000 Z
+  where: github
+  who: 209367218
+- _id: 783859
+  _job: 49059347138
+  _time: 2026-12-13 03:05:12.969282820 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: '628'
+  details: The pull request jcabi/jcabi-dynamo#631 has been opened by @eazyhood.
+  event_id: 21389009936
+  event_type: PullRequestEvent
+  issue: 631
+  repository: 12589687
+  what: pull-was-opened
+  when: 2026-11-26 14:01:19.000000000 Z
+  where: github
+  who: 209367218
+- _id: 783860
+  _job: 49059347138
+  _time: 2026-12-13 03:05:13.226167216 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  details: The issue jcabi/jcabi-dynamo#630 has been opened by @yegor256.
+  event_id: 21365487578
+  event_type: IssuesEvent
+  issue: 630
+  repository: 12589687
+  what: issue-was-opened
+  when: 2026-11-26 09:48:07.000000000 Z
+  where: github
+  who: 526301
+- _id: 783861
+  _job: 49059347138
+  _time: 2026-12-13 03:05:19.896179217 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: update-dependencies
+  details: The pull request jcabi/jcabi-email#177 has been opened by @yegor256.
+  event_id: 23213763383
+  event_type: PullRequestEvent
+  issue: 177
+  repository: 25780072
+  what: pull-was-opened
+  when: 2026-12-12 13:16:23.000000000 Z
+  where: github
+  who: 526301
+- _id: 783862
+  _job: 49059347138
+  _time: 2026-12-13 03:05:20.440562331 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/reviewdog-action-actionlint-1.x
+  details: The pull request jcabi/jcabi-email#176 has been opened by @renovate[bot].
+  event_id: 23199150301
+  event_type: PullRequestEvent
+  issue: 176
+  repository: 25780072
+  what: pull-was-opened
+  when: 2026-12-12 08:30:11.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783863
+  _job: 49059347138
+  _time: 2026-12-13 03:05:22.130496604 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 3
+  commits: 1
+  details: The pull request jcabi/jcabi-email#175 has been reviewed by @yegor256 with
+    2 HoC and 3 comments.
+  event_id: 22491016809
+  event_type: PullRequestReviewEvent
+  files: 1
+  hoc: 2
+  issue: 175
+  repository: 25780072
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-12-07 02:29:01.000000000 Z
+  where: github
+  who: 526301
+- _id: 783864
+  _job: 49059347138
+  _time: 2026-12-13 03:05:22.809897777 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/greenmail-monorepo
+  details: The pull request jcabi/jcabi-email#175 has been opened by @renovate[bot].
+  event_id: 22485742283
+  event_type: PullRequestEvent
+  issue: 175
+  repository: 25780072
+  what: pull-was-opened
+  when: 2026-12-07 01:06:10.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783865
+  _job: 49059347138
+  _time: 2026-12-13 03:05:24.048058694 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/reviewdog-action-actionlint-1.x
+  details: The pull request jcabi/jcabi-email#174 has been opened by @renovate[bot].
+  event_id: 22189360726
+  event_type: PullRequestEvent
+  issue: 174
+  repository: 25780072
+  what: pull-was-opened
+  when: 2026-12-03 21:32:12.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783866
+  _job: 49059347138
+  _time: 2026-12-13 03:05:25.674571314 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 3
+  commits: 1
+  details: The pull request jcabi/jcabi-email#173 has been reviewed by @yegor256 with
+    2 HoC and 3 comments.
+  event_id: 21977671452
+  event_type: PullRequestReviewEvent
+  files: 1
+  hoc: 2
+  issue: 173
+  repository: 25780072
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-12-02 08:30:41.000000000 Z
+  where: github
+  who: 526301
+- _id: 783867
+  _job: 49059347138
+  _time: 2026-12-13 03:05:26.153524055 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/greenmail-monorepo
+  details: The pull request jcabi/jcabi-email#173 has been opened by @renovate[bot].
+  event_id: 21964639542
+  event_type: PullRequestEvent
+  issue: 173
+  repository: 25780072
+  what: pull-was-opened
+  when: 2026-12-02 05:57:53.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783868
+  _job: 49059347138
+  _time: 2026-12-13 03:05:27.358972163 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: deps-greenmail-2.1.16
+  details: The pull request jcabi/jcabi-email#172 has been opened by @yegor256.
+  event_id: 21890118794
+  event_type: PullRequestEvent
+  issue: 172
+  repository: 25780072
+  what: pull-was-opened
+  when: 2026-12-01 16:40:33.000000000 Z
+  where: github
+  who: 526301
+- _id: 783869
+  _job: 49059347138
+  _time: 2026-12-13 03:05:27.775555920 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/crate-ci-typos-1.x
+  details: The pull request jcabi/jcabi-email#171 has been opened by @renovate[bot].
+  event_id: 21856924970
+  event_type: PullRequestEvent
+  issue: 171
+  repository: 25780072
+  what: pull-was-opened
+  when: 2026-12-01 11:29:00.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783870
+  _job: 49059347138
+  _time: 2026-12-13 03:05:28.064900013 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 0
+  commits: 3
+  details: The pull request jcabi/jcabi-email#170 has been reviewed by @yegor256 with
+    31 HoC and 0 comments.
+  event_id: 21548198095
+  event_type: PullRequestReviewEvent
+  files: 2
+  hoc: 31
+  issue: 170
+  repository: 25780072
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-11-28 02:38:51.000000000 Z
+  where: github
+  who: 526301
+- _id: 783871
+  _job: 49059347138
+  _time: 2026-12-13 03:05:28.991932132 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: '166'
+  details: The pull request jcabi/jcabi-email#170 has been opened by @eazyhood.
+  event_id: 21389702409
+  event_type: PullRequestEvent
+  issue: 170
+  repository: 25780072
+  what: pull-was-opened
+  when: 2026-11-26 14:08:21.000000000 Z
+  where: github
+  who: 209367218
+- _id: 783872
+  _job: 49059347138
+  _time: 2026-12-13 03:05:35.059624713 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 3
+  commits: 1
+  details: The pull request jcabi/jcabi-http#688 has been reviewed by @yegor256 with
+    2 HoC and 3 comments.
+  event_id: 23224964795
+  event_type: PullRequestReviewEvent
+  files: 1
+  hoc: 2
+  issue: 688
+  repository: 16312153
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-12-12 16:28:49.000000000 Z
+  where: github
+  who: 526301
+- _id: 783873
+  _job: 49059347138
+  _time: 2026-12-13 03:05:36.280417287 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: upgrade-httpcomponents-5
+  details: The pull request jcabi/jcabi-http#691 has been opened by @yegor256.
+  event_id: 23221659502
+  event_type: PullRequestEvent
+  issue: 691
+  repository: 16312153
+  what: pull-was-opened
+  when: 2026-12-12 15:34:10.000000000 Z
+  where: github
+  who: 526301
+- _id: 783874
+  _job: 49059347138
+  _time: 2026-12-13 03:05:37.016309679 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: update-saxon-he
+  details: The pull request jcabi/jcabi-http#690 has been opened by @yegor256.
+  event_id: 23221493570
+  event_type: PullRequestEvent
+  issue: 690
+  repository: 16312153
+  what: pull-was-opened
+  when: 2026-12-12 15:31:27.000000000 Z
+  where: github
+  who: 526301
+- _id: 783875
+  _job: 49059347138
+  _time: 2026-12-13 03:05:37.851248799 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: upgrade-jackson-3
+  details: The pull request jcabi/jcabi-http#689 has been opened by @yegor256.
+  event_id: 23220605145
+  event_type: PullRequestEvent
+  issue: 689
+  repository: 16312153
+  what: pull-was-opened
+  when: 2026-12-12 15:16:37.000000000 Z
+  where: github
+  who: 526301
+- _id: 783876
+  _job: 49059347138
+  _time: 2026-12-13 03:05:38.237309550 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/reviewdog-action-actionlint-1.x
+  details: The pull request jcabi/jcabi-http#688 has been opened by @renovate[bot].
+  event_id: 23204965029
+  event_type: PullRequestEvent
+  issue: 688
+  repository: 16312153
+  what: pull-was-opened
+  when: 2026-12-12 10:26:22.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783877
+  _job: 49059347138
+  _time: 2026-12-13 03:05:40.855749324 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: update-dependencies-20261207
+  details: The pull request jcabi/jcabi-http#687 has been opened by @yegor256.
+  event_id: 22485604099
+  event_type: PullRequestEvent
+  issue: 687
+  repository: 16312153
+  what: pull-was-opened
+  when: 2026-12-07 01:03:58.000000000 Z
+  where: github
+  who: 526301
+- _id: 783878
+  _job: 49059347138
+  _time: 2026-12-13 03:05:41.401385321 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: 588-cookie-without-equals
+  comments: 1
+  comments_appreciated: 0
+  comments_by_author: 1
+  comments_by_reviewers: 0
+  comments_resolved: 0
+  comments_to_code: 0
+  details: The pull request jcabi/jcabi-http#677 has been closed by @amalsaidov, with
+    43 HoC and 1 comments.
+  event_id: 22315727229
+  event_type: PullRequestEvent
+  failed_builds: 0
+  files: 2
+  hoc: 43
+  issue: 677
+  repository: 16312153
+  review: 2026-11-24 01:48:27.000000000 Z
+  succeeded_builds: 10
+  suggestions: 0
+  what: pull-was-closed
+  when: 2026-11-24 01:48:27.000000000 Z
+  where: github
+  who: 58995855
+- _id: 783879
+  _job: 49059347138
+  _time: 2026-12-13 03:05:50.181851802 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: testcontainers-stable-update
+  details: The pull request jcabi/jcabi-http#686 has been opened by @yegor256.
+  event_id: 22254996833
+  event_type: PullRequestEvent
+  issue: 686
+  repository: 16312153
+  what: pull-was-opened
+  when: 2026-12-04 10:38:35.000000000 Z
+  where: github
+  who: 526301
+- _id: 783880
+  _job: 49059347138
+  _time: 2026-12-13 03:05:50.890710706 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: update-grizzly-servlet-server
+  details: The pull request jcabi/jcabi-http#685 has been opened by @yegor256.
+  event_id: 22253292784
+  event_type: PullRequestEvent
+  issue: 685
+  repository: 16312153
+  what: pull-was-opened
+  when: 2026-12-04 10:19:48.000000000 Z
+  where: github
+  who: 526301
+- _id: 783881
+  _job: 49059347138
+  _time: 2026-12-13 03:05:51.690118921 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: junit-stable-update
+  details: The pull request jcabi/jcabi-http#684 has been opened by @yegor256.
+  event_id: 22251978139
+  event_type: PullRequestEvent
+  issue: 684
+  repository: 16312153
+  what: pull-was-opened
+  when: 2026-12-04 10:05:16.000000000 Z
+  where: github
+  who: 526301
+- _id: 783882
+  _job: 49059347138
+  _time: 2026-12-13 03:05:52.313893631 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: jakarta-ee-bom-update
+  details: The pull request jcabi/jcabi-http#683 has been opened by @yegor256.
+  event_id: 22250729002
+  event_type: PullRequestEvent
+  issue: 683
+  repository: 16312153
+  what: pull-was-opened
+  when: 2026-12-04 09:51:38.000000000 Z
+  where: github
+  who: 526301
+- _id: 783883
+  _job: 49059347138
+  _time: 2026-12-13 03:05:53.047217719 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 3
+  commits: 1
+  details: The pull request jcabi/jcabi-http#682 has been reviewed by @yegor256 with
+    2 HoC and 3 comments.
+  event_id: 22216860638
+  event_type: PullRequestReviewEvent
+  files: 1
+  hoc: 2
+  issue: 682
+  repository: 16312153
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-12-04 02:47:25.000000000 Z
+  where: github
+  who: 526301
+- _id: 783884
+  _job: 49059347138
+  _time: 2026-12-13 03:05:53.574264550 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/reviewdog-action-actionlint-1.x
+  details: The pull request jcabi/jcabi-http#682 has been opened by @renovate[bot].
+  event_id: 22192957894
+  event_type: PullRequestEvent
+  issue: 682
+  repository: 16312153
+  what: pull-was-opened
+  when: 2026-12-03 22:07:36.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783885
+  _job: 49059347138
+  _time: 2026-12-13 03:05:56.114773029 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 3
+  commits: 1
+  details: The pull request jcabi/jcabi-http#681 has been reviewed by @yegor256 with
+    2 HoC and 3 comments.
+  event_id: 21839625333
+  event_type: PullRequestReviewEvent
+  files: 1
+  hoc: 2
+  issue: 681
+  repository: 16312153
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-12-01 08:32:39.000000000 Z
+  where: github
+  who: 526301
+- _id: 783886
+  _job: 49059347138
+  _time: 2026-12-13 03:05:56.878188744 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/crate-ci-typos-1.x
+  details: The pull request jcabi/jcabi-http#681 has been opened by @renovate[bot].
+  event_id: 21818233789
+  event_type: PullRequestEvent
+  issue: 681
+  repository: 16312153
+  what: pull-was-opened
+  when: 2026-12-01 03:58:17.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783887
+  _job: 49059347138
+  _time: 2026-12-13 03:05:59.151751698 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: dependency-refresh
+  details: The pull request jcabi/jcabi-http#680 has been opened by @yegor256.
+  event_id: 21525297526
+  event_type: PullRequestEvent
+  issue: 680
+  repository: 16312153
+  what: pull-was-opened
+  when: 2026-11-27 19:49:33.000000000 Z
+  where: github
+  who: 526301
+- _id: 783888
+  _job: 49059347138
+  _time: 2026-12-13 03:05:59.717218412 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 3
+  commits: 1
+  details: The pull request jcabi/jcabi-http#679 has been reviewed by @yegor256 with
+    4 HoC and 3 comments.
+  event_id: 21511016007
+  event_type: PullRequestReviewEvent
+  files: 1
+  hoc: 4
+  issue: 679
+  repository: 16312153
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-11-27 16:41:19.000000000 Z
+  where: github
+  who: 526301
+- _id: 783889
+  _job: 49059347138
+  _time: 2026-12-13 03:06:00.238440986 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/junit-framework-monorepo
+  details: The pull request jcabi/jcabi-http#679 has been opened by @renovate[bot].
+  event_id: 21504291674
+  event_type: PullRequestEvent
+  issue: 679
+  repository: 16312153
+  what: pull-was-opened
+  when: 2026-11-27 15:24:40.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783890
+  _job: 49059347138
+  _time: 2026-12-13 03:06:00.712488749 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  details: The issue jcabi/jcabi-http#178 has been closed by @yegor256.
+  event_id: 21472534342
+  event_type: IssuesEvent
+  issue: 178
+  repository: 16312153
+  what: issue-was-closed
+  when: 2026-11-27 09:18:58.000000000 Z
+  where: github
+  who: 526301
+- _id: 783891
+  _job: 49059347138
+  _time: 2026-12-13 03:06:01.346487510 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 3
+  commits: 1
+  details: The pull request jcabi/jcabi-http#678 has been reviewed by @yegor256 with
+    2 HoC and 3 comments.
+  event_id: 21446828279
+  event_type: PullRequestReviewEvent
+  files: 1
+  hoc: 2
+  issue: 678
+  repository: 16312153
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-11-27 02:48:08.000000000 Z
+  where: github
+  who: 526301
+- _id: 783892
+  _job: 49059347138
+  _time: 2026-12-13 03:06:01.853376891 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/mockito-monorepo
+  details: The pull request jcabi/jcabi-http#678 has been opened by @renovate[bot].
+  event_id: 21442653599
+  event_type: PullRequestEvent
+  issue: 678
+  repository: 16312153
+  what: pull-was-opened
+  when: 2026-11-27 01:35:31.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783893
+  _job: 49059347138
+  _time: 2026-12-13 03:06:05.797173258 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: deps/lombok-1.18.48
+  details: The pull request jcabi/jcabi-aether#198 has been opened by @yegor256.
+  event_id: 23211774010
+  event_type: PullRequestEvent
+  issue: 198
+  repository: 12587970
+  what: pull-was-opened
+  when: 2026-12-12 12:39:28.000000000 Z
+  where: github
+  who: 526301
+- _id: 783894
+  _job: 49059347138
+  _time: 2026-12-13 03:06:07.466250345 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/aspectj.version
+  details: The pull request jcabi/jcabi-aether#197 has been opened by @renovate[bot].
+  event_id: 21534121062
+  event_type: PullRequestEvent
+  issue: 197
+  repository: 12587970
+  what: pull-was-opened
+  when: 2026-11-27 22:04:30.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783895
+  _job: 49059347138
+  _time: 2026-12-13 03:06:11.702539759 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: update-dependencies
+  details: The pull request jcabi/jcabi-maven-plugin#321 has been opened by @yegor256.
+  event_id: 23219678582
+  event_type: PullRequestEvent
+  issue: 321
+  repository: 12591138
+  what: pull-was-opened
+  when: 2026-12-12 15:01:29.000000000 Z
+  where: github
+  who: 526301
+- _id: 783896
+  _job: 49059347138
+  _time: 2026-12-13 03:06:12.213307149 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/reviewdog-action-actionlint-1.x
+  details: The pull request jcabi/jcabi-maven-plugin#320 has been opened by @renovate[bot].
+  event_id: 23205385514
+  event_type: PullRequestEvent
+  issue: 320
+  repository: 12591138
+  what: pull-was-opened
+  when: 2026-12-12 10:34:47.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783897
+  _job: 49059347138
+  _time: 2026-12-13 03:06:12.489942132 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/org.apache.maven-maven-plugin-api-3.x
+  details: The pull request jcabi/jcabi-maven-plugin#319 has been opened by @renovate[bot].
+  event_id: 23205380727
+  event_type: PullRequestEvent
+  issue: 319
+  repository: 12591138
+  what: pull-was-opened
+  when: 2026-12-12 10:34:41.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783898
+  _job: 49059347138
+  _time: 2026-12-13 03:06:12.745187748 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/org.apache.maven-maven-core-3.x
+  details: The pull request jcabi/jcabi-maven-plugin#318 has been opened by @renovate[bot].
+  event_id: 23192492219
+  event_type: PullRequestEvent
+  issue: 318
+  repository: 12591138
+  what: pull-was-opened
+  when: 2026-12-12 06:15:32.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783899
+  _job: 49059347138
+  _time: 2026-12-13 03:06:12.978049322 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/org.apache.maven-maven-artifact-3.x
+  details: The pull request jcabi/jcabi-maven-plugin#317 has been opened by @renovate[bot].
+  event_id: 23192486461
+  event_type: PullRequestEvent
+  issue: 317
+  repository: 12591138
+  what: pull-was-opened
+  when: 2026-12-12 06:15:24.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783900
+  _job: 49059347138
+  _time: 2026-12-13 03:06:15.034807753 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: deps-update-20261207
+  details: The pull request jcabi/jcabi-maven-plugin#316 has been opened by @yegor256.
+  event_id: 22502373050
+  event_type: PullRequestEvent
+  issue: 316
+  repository: 12591138
+  what: pull-was-opened
+  when: 2026-12-07 05:21:14.000000000 Z
+  where: github
+  who: 526301
+- _id: 783901
+  _job: 49059347138
+  _time: 2026-12-13 03:06:16.066773394 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/org.codehaus.mojo-versions-maven-plugin-2.x
+  details: The pull request jcabi/jcabi-maven-plugin#315 has been opened by @renovate[bot].
+  event_id: 22424149599
+  event_type: PullRequestEvent
+  issue: 315
+  repository: 12591138
+  what: pull-was-opened
+  when: 2026-12-06 06:09:20.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783902
+  _job: 49059347138
+  _time: 2026-12-13 03:06:16.343013065 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/org.codehaus.mojo-buildnumber-maven-plugin-3.x
+  details: The pull request jcabi/jcabi-maven-plugin#314 has been opened by @renovate[bot].
+  event_id: 22424145035
+  event_type: PullRequestEvent
+  issue: 314
+  repository: 12591138
+  what: pull-was-opened
+  when: 2026-12-06 06:09:14.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783903
+  _job: 49059347138
+  _time: 2026-12-13 03:06:17.169197385 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/reviewdog-action-actionlint-1.x
+  details: The pull request jcabi/jcabi-maven-plugin#313 has been opened by @renovate[bot].
+  event_id: 22164355435
+  event_type: PullRequestEvent
+  issue: 313
+  repository: 12591138
+  what: pull-was-opened
+  when: 2026-12-03 17:35:24.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783904
+  _job: 49059347138
+  _time: 2026-12-13 03:06:18.110841488 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/crate-ci-typos-1.x
+  details: The pull request jcabi/jcabi-maven-plugin#312 has been opened by @renovate[bot].
+  event_id: 21843945382
+  event_type: PullRequestEvent
+  issue: 312
+  repository: 12591138
+  what: pull-was-opened
+  when: 2026-12-01 09:17:35.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783905
+  _job: 49059347138
+  _time: 2026-12-13 03:06:18.772634951 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 3
+  commits: 1
+  details: The pull request jcabi/jcabi-maven-plugin#311 has been reviewed by @yegor256
+    with 2 HoC and 3 comments.
+  event_id: 21707520813
+  event_type: PullRequestReviewEvent
+  files: 1
+  hoc: 2
+  issue: 311
+  repository: 12591138
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-11-30 08:36:34.000000000 Z
+  where: github
+  who: 526301
+- _id: 783906
+  _job: 49059347138
+  _time: 2026-12-13 03:06:19.311001545 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/org.codehaus.mojo-build-helper-maven-plugin-3.x
+  details: The pull request jcabi/jcabi-maven-plugin#311 has been opened by @renovate[bot].
+  event_id: 21699432180
+  event_type: PullRequestEvent
+  issue: 311
+  repository: 12591138
+  what: pull-was-opened
+  when: 2026-11-30 06:56:23.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783907
+  _job: 49059347138
+  _time: 2026-12-13 03:06:20.774082909 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/org.apache.maven-maven-plugin-api-3.x
+  comments: 0
+  comments_appreciated: 0
+  comments_by_author: 0
+  comments_by_reviewers: 0
+  comments_resolved: 0
+  comments_to_code: 0
+  details: The pull request jcabi/jcabi-maven-plugin#304 has been closed by @renovate[bot],
+    with 2 HoC and 0 comments.
+  event_id: 21469915619
+  event_type: PullRequestEvent
+  failed_builds: 3
+  files: 1
+  hoc: 2
+  issue: 304
+  repository: 12591138
+  succeeded_builds: 5
+  suggestions: 0
+  what: pull-was-closed
+  when: 2026-11-23 03:05:41.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783908
+  _job: 49059347138
+  _time: 2026-12-13 03:06:27.363484406 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/org.apache.maven-maven-model-3.x
+  comments: 0
+  comments_appreciated: 0
+  comments_by_author: 0
+  comments_by_reviewers: 0
+  comments_resolved: 0
+  comments_to_code: 0
+  details: The pull request jcabi/jcabi-maven-plugin#303 has been closed by @renovate[bot],
+    with 2 HoC and 0 comments.
+  event_id: 21469913678
+  event_type: PullRequestEvent
+  failed_builds: 3
+  files: 1
+  hoc: 2
+  issue: 303
+  repository: 12591138
+  succeeded_builds: 5
+  suggestions: 0
+  what: pull-was-closed
+  when: 2026-11-23 03:05:37.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783909
+  _job: 49059347138
+  _time: 2026-12-13 03:06:34.039434547 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/org.apache.maven-maven-core-3.x
+  comments: 3
+  comments_appreciated: 1
+  comments_by_author: 0
+  comments_by_reviewers: 3
+  comments_resolved: 0
+  comments_to_code: 0
+  details: The pull request jcabi/jcabi-maven-plugin#302 has been closed by @renovate[bot],
+    with 2 HoC and 3 comments.
+  event_id: 21469910339
+  event_type: PullRequestEvent
+  failed_builds: 3
+  files: 1
+  hoc: 2
+  issue: 302
+  repository: 12591138
+  review: 2026-11-16 16:34:19.000000000 Z
+  succeeded_builds: 5
+  suggestions: 0
+  what: pull-was-closed
+  when: 2026-11-23 03:05:32.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783910
+  _job: 49059347138
+  _time: 2026-12-13 03:06:42.977846113 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/org.apache.maven-maven-artifact-3.x
+  comments: 0
+  comments_appreciated: 0
+  comments_by_author: 0
+  comments_by_reviewers: 0
+  comments_resolved: 0
+  comments_to_code: 0
+  details: The pull request jcabi/jcabi-maven-plugin#301 has been closed by @renovate[bot],
+    with 2 HoC and 0 comments.
+  event_id: 21469906054
+  event_type: PullRequestEvent
+  failed_builds: 3
+  files: 1
+  hoc: 2
+  issue: 301
+  repository: 12591138
+  succeeded_builds: 5
+  suggestions: 0
+  what: pull-was-closed
+  when: 2026-11-23 03:05:28.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783911
+  _job: 49059347138
+  _time: 2026-12-13 03:06:53.244685965 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: update-uncovered-dependencies
+  details: The pull request jcabi/jcabi-matchers#260 has been opened by @yegor256.
+  event_id: 23219052885
+  event_type: PullRequestEvent
+  issue: 260
+  repository: 19194296
+  what: pull-was-opened
+  when: 2026-12-12 14:50:52.000000000 Z
+  where: github
+  who: 526301
+- _id: 783912
+  _job: 49059347138
+  _time: 2026-12-13 03:06:53.902525904 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/jakarta.xml.bind-jakarta.xml.bind-api-4.x
+  details: The pull request jcabi/jcabi-matchers#259 has been opened by @renovate[bot].
+  event_id: 22609942271
+  event_type: PullRequestEvent
+  issue: 259
+  repository: 19194296
+  what: pull-was-opened
+  when: 2026-12-07 23:09:51.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783913
+  _job: 49059347138
+  _time: 2026-12-13 03:06:54.777965416 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/reviewdog-action-actionlint-1.x
+  details: The pull request jcabi/jcabi-matchers#258 has been opened by @renovate[bot].
+  event_id: 22189645005
+  event_type: PullRequestEvent
+  issue: 258
+  repository: 19194296
+  what: pull-was-opened
+  when: 2026-12-03 21:35:00.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783914
+  _job: 49059347138
+  _time: 2026-12-13 03:06:55.901685116 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: chore/maven-updates
+  details: The pull request jcabi/jcabi-matchers#257 has been opened by @yegor256.
+  event_id: 21887678660
+  event_type: PullRequestEvent
+  issue: 257
+  repository: 19194296
+  what: pull-was-opened
+  when: 2026-12-01 16:20:13.000000000 Z
+  where: github
+  who: 526301
+- _id: 783915
+  _job: 49059347138
+  _time: 2026-12-13 03:06:56.666781797 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: chore/workflow-dependencies
+  details: The pull request jcabi/jcabi-matchers#256 has been opened by @yegor256.
+  event_id: 21886923193
+  event_type: PullRequestEvent
+  issue: 256
+  repository: 19194296
+  what: pull-was-opened
+  when: 2026-12-01 16:14:00.000000000 Z
+  where: github
+  who: 526301
+- _id: 783916
+  _job: 49059347138
+  _time: 2026-12-13 03:06:56.922869071 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/crate-ci-typos-1.x
+  details: The pull request jcabi/jcabi-matchers#255 has been opened by @renovate[bot].
+  event_id: 21820152805
+  event_type: PullRequestEvent
+  issue: 255
+  repository: 19194296
+  what: pull-was-opened
+  when: 2026-12-01 04:27:03.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783917
+  _job: 49059347138
+  _time: 2026-12-13 03:06:57.343267957 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 0
+  commits: 1
+  details: The pull request jcabi/jcabi-matchers#254 has been reviewed by @yegor256
+    with 107 HoC and 0 comments.
+  event_id: 21544698344
+  event_type: PullRequestReviewEvent
+  files: 2
+  hoc: 107
+  issue: 254
+  repository: 19194296
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-11-28 01:21:08.000000000 Z
+  where: github
+  who: 526301
+- _id: 783918
+  _job: 49059347138
+  _time: 2026-12-13 03:06:58.008425709 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: '253'
+  details: The pull request jcabi/jcabi-matchers#254 has been opened by @eazyhood.
+  event_id: 21389801236
+  event_type: PullRequestEvent
+  issue: 254
+  repository: 19194296
+  what: pull-was-opened
+  when: 2026-11-26 14:09:25.000000000 Z
+  where: github
+  who: 209367218
+- _id: 783919
+  _job: 49059347138
+  _time: 2026-12-13 03:06:59.744390274 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 3
+  commits: 1
+  details: The pull request jcabi/jcabi-urn#144 has been reviewed by @yegor256 with
+    2 HoC and 3 comments.
+  event_id: 23200660167
+  event_type: PullRequestReviewEvent
+  files: 1
+  hoc: 2
+  issue: 144
+  repository: 12589424
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-12-12 09:00:56.000000000 Z
+  where: github
+  who: 526301
+- _id: 783920
+  _job: 49059347138
+  _time: 2026-12-13 03:07:00.530542946 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/reviewdog-action-actionlint-1.x
+  details: The pull request jcabi/jcabi-urn#144 has been opened by @renovate[bot].
+  event_id: 23191476304
+  event_type: PullRequestEvent
+  issue: 144
+  repository: 12589424
+  what: pull-was-opened
+  when: 2026-12-12 05:55:35.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783921
+  _job: 49059347138
+  _time: 2026-12-13 03:07:02.516106134 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: chore/update-dependencies
+  details: The pull request jcabi/jcabi-urn#143 has been opened by @yegor256.
+  event_id: 22495160339
+  event_type: PullRequestEvent
+  issue: 143
+  repository: 12589424
+  what: pull-was-opened
+  when: 2026-12-07 03:32:48.000000000 Z
+  where: github
+  who: 526301
+- _id: 783922
+  _job: 49059347138
+  _time: 2026-12-13 03:07:02.903293928 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  details: The issue jcabi/jcabi-urn#142 has been opened by @yegor256.
+  event_id: 22417971809
+  event_type: IssuesEvent
+  issue: 142
+  repository: 12589424
+  what: issue-was-opened
+  when: 2026-12-06 03:46:58.000000000 Z
+  where: github
+  who: 526301
+- _id: 783923
+  _job: 49059347138
+  _time: 2026-12-13 03:07:04.215752399 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 3
+  commits: 1
+  details: The pull request jcabi/jcabi-urn#141 has been reviewed by @yegor256 with
+    2 HoC and 3 comments.
+  event_id: 22215419665
+  event_type: PullRequestReviewEvent
+  files: 1
+  hoc: 2
+  issue: 141
+  repository: 12589424
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-12-04 02:28:03.000000000 Z
+  where: github
+  who: 526301
+- _id: 783924
+  _job: 49059347138
+  _time: 2026-12-13 03:07:04.779529437 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/reviewdog-action-actionlint-1.x
+  details: The pull request jcabi/jcabi-urn#141 has been opened by @renovate[bot].
+  event_id: 22185780268
+  event_type: PullRequestEvent
+  issue: 141
+  repository: 12589424
+  what: pull-was-opened
+  when: 2026-12-03 20:56:54.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783925
+  _job: 49059347138
+  _time: 2026-12-13 03:07:07.011262345 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 3
+  commits: 1
+  details: The pull request jcabi/jcabi-urn#140 has been reviewed by @yegor256 with
+    2 HoC and 3 comments.
+  event_id: 21842747989
+  event_type: PullRequestReviewEvent
+  files: 1
+  hoc: 2
+  issue: 140
+  repository: 12589424
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-12-01 09:05:18.000000000 Z
+  where: github
+  who: 526301
+- _id: 783926
+  _job: 49059347138
+  _time: 2026-12-13 03:07:07.604330118 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/crate-ci-typos-1.x
+  details: The pull request jcabi/jcabi-urn#140 has been opened by @renovate[bot].
+  event_id: 21819702311
+  event_type: PullRequestEvent
+  issue: 140
+  repository: 12589424
+  what: pull-was-opened
+  when: 2026-12-01 04:20:20.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783927
+  _job: 49059347138
+  _time: 2026-12-13 03:07:08.468777435 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  details: The issue jcabi/jcabi-urn#137 has been closed by @yegor256.
+  event_id: 21483271306
+  event_type: IssuesEvent
+  issue: 137
+  repository: 12589424
+  what: issue-was-closed
+  when: 2026-11-27 11:24:21.000000000 Z
+  where: github
+  who: 526301
+- _id: 783928
+  _job: 49059347138
+  _time: 2026-12-13 03:07:08.869439809 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 0
+  commits: 1
+  details: The pull request jcabi/jcabi-urn#139 has been reviewed by @yegor256 with
+    29 HoC and 0 comments.
+  event_id: 21483238868
+  event_type: PullRequestReviewEvent
+  files: 2
+  hoc: 29
+  issue: 139
+  repository: 12589424
+  review_comments: 0
+  what: pull-was-reviewed
+  when: 2026-11-27 11:23:58.000000000 Z
+  where: github
+  who: 526301
+- _id: 783929
+  _job: 49059347138
+  _time: 2026-12-13 03:07:09.411336297 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: '137'
+  details: The pull request jcabi/jcabi-urn#139 has been opened by @eazyhood.
+  event_id: 21388987820
+  event_type: PullRequestEvent
+  issue: 139
+  repository: 12589424
+  what: pull-was-opened
+  when: 2026-11-26 14:01:05.000000000 Z
+  where: github
+  who: 209367218
+- _id: 783930
+  _job: 49059347138
+  _time: 2026-12-13 03:08:48.390837517 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  since: *2692
+  total_builds_ran: 5249
+  total_commits_pushed: 242
+  total_hoc_committed: 3464
+  total_issues_created: 267
+  total_pulls_submitted: 245
+  total_releases_published: 0
+  total_reviews_submitted: 156
+  what: quantity-of-deliverables
+  when: 2026-12-13 03:08:48.377546204 Z
+- _id: 783931
+  _job: 49059347138
+  _time: 2026-12-13 03:11:22.795515994 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  details: The issue jcabi/jcabi-urn#137 has been opened earlier by @yegor256.
+  issue: 137
+  repository: 12589424
+  what: issue-was-opened
+  when: 2026-11-16 14:29:36.000000000 Z
+  where: github
+  who: 526301
+- _id: 783932
+  _job: 49059347138
+  _time: 2026-12-13 03:11:40.086654805 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: chore/maven-dependency-updates
+  comments: 0
+  comments_appreciated: 0
+  comments_by_author: 0
+  comments_by_reviewers: 0
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-latex-maven-plugin#99 has been "pull-was-merged".
+  failed_builds: 0
+  files: 2
+  hoc: 27
+  issue: 99
+  repository: 20635353
+  succeeded_builds: 15
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-12-06 21:33:00.000000000 Z
+  where: github
+  who: 526301
+- _id: 783933
+  _job: 49059347138
+  _time: 2026-12-13 03:11:50.320589225 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/crate-ci-typos-1.x
+  comments: 0
+  comments_appreciated: 0
+  comments_by_author: 0
+  comments_by_reviewers: 0
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-ssh#395 has been "pull-was-merged".
+  failed_builds: 0
+  files: 1
+  hoc: 2
+  issue: 395
+  repository: 23238769
+  succeeded_builds: 10
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-12-12 13:48:55.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783934
+  _job: 49059347138
+  _time: 2026-12-13 03:11:58.948261433 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: '131'
+  comments: 0
+  comments_appreciated: 0
+  comments_by_author: 0
+  comments_by_reviewers: 0
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-immutable#154 has been "pull-was-merged".
+  failed_builds: 0
+  files: 6
+  hoc: 102
+  issue: 154
+  repository: 16403286
+  review: 2026-11-11 05:01:04.000000000 Z
+  succeeded_builds: 7
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-12-01 21:29:15.000000000 Z
+  where: github
+  who: 526301
+- _id: 783935
+  _job: 49059347138
+  _time: 2026-12-13 03:12:08.748248429 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: '137'
+  comments: 0
+  comments_appreciated: 0
+  comments_by_author: 0
+  comments_by_reviewers: 0
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-urn#139 has been "pull-was-merged".
+  failed_builds: 0
+  files: 2
+  hoc: 29
+  issue: 139
+  repository: 12589424
+  review: 2026-11-27 11:23:54.000000000 Z
+  succeeded_builds: 7
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-11-27 11:24:16.000000000 Z
+  where: github
+  who: 526301
+- _id: 783936
+  _job: 49059347138
+  _time: 2026-12-13 03:12:17.340271669 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/com.yegor256-together-0.x
+  comments: 0
+  comments_appreciated: 0
+  comments_by_author: 0
+  comments_by_reviewers: 0
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-xml#593 has been "pull-was-merged".
+  failed_builds: 0
+  files: 1
+  hoc: 2
+  issue: 593
+  repository: 13717355
+  succeeded_builds: 11
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-12-01 22:10:44.000000000 Z
+  where: github
+  who: 526301
+- _id: 783937
+  _job: 49059347138
+  _time: 2026-12-13 03:12:29.424739572 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/org.codehaus.mojo-build-helper-maven-plugin-3.x
+  comments: 3
+  comments_appreciated: 1
+  comments_by_author: 0
+  comments_by_reviewers: 3
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-maven-plugin#311 has been "pull-was-merged".
+  failed_builds: 0
+  files: 1
+  hoc: 2
+  issue: 311
+  repository: 12591138
+  review: 2026-11-30 08:36:32.000000000 Z
+  succeeded_builds: 8
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-11-30 08:46:57.000000000 Z
+  where: github
+  who: 8086956
+- _id: 783938
+  _job: 49059347138
+  _time: 2026-12-13 03:12:45.362533256 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/org.codehaus.plexus-plexus-xml-4.x
+  comments: 3
+  comments_appreciated: 1
+  comments_by_author: 0
+  comments_by_reviewers: 3
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-mysql-maven-plugin#334 has been "pull-was-merged".
+  failed_builds: 0
+  files: 1
+  hoc: 2
+  issue: 334
+  repository: 13359002
+  review: 2026-11-27 16:31:24.000000000 Z
+  succeeded_builds: 8
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-11-27 16:43:24.000000000 Z
+  where: github
+  who: 8086956
+- _id: 783939
+  _job: 49059347138
+  _time: 2026-12-13 03:12:59.051433645 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/java
+  comments: 0
+  comments_appreciated: 0
+  comments_by_author: 0
+  comments_by_reviewers: 0
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-beanstalk-maven-plugin#126 has been "pull-was-merged".
+  failed_builds: 0
+  files: 1
+  hoc: 2
+  issue: 126
+  repository: 12591371
+  succeeded_builds: 11
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-11-25 23:04:22.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783940
+  _job: 49059347138
+  _time: 2026-12-13 03:13:09.954795950 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/crate-ci-typos-1.x
+  comments: 3
+  comments_appreciated: 1
+  comments_by_author: 0
+  comments_by_reviewers: 3
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-maven-slf4j#148 has been "pull-was-merged".
+  failed_builds: 0
+  files: 1
+  hoc: 2
+  issue: 148
+  repository: 12591339
+  review: 2026-12-01 16:40:00.000000000 Z
+  succeeded_builds: 9
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-12-01 17:00:30.000000000 Z
+  where: github
+  who: 8086956
+- _id: 783941
+  _job: 49059347138
+  _time: 2026-12-13 03:13:25.850066062 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: chore/update-ci-maven
+  comments: 0
+  comments_appreciated: 0
+  comments_by_author: 0
+  comments_by_reviewers: 0
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-latex-maven-plugin#100 has been "pull-was-merged".
+  failed_builds: 0
+  files: 3
+  hoc: 8
+  issue: 100
+  repository: 20635353
+  succeeded_builds: 14
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-12-07 01:32:54.000000000 Z
+  where: github
+  who: 526301
+- _id: 783942
+  _job: 49059347138
+  _time: 2026-12-13 03:13:35.116299380 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/com.github.mwiede-jsch-2.x
+  comments: 0
+  comments_appreciated: 0
+  comments_by_author: 0
+  comments_by_reviewers: 0
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-ssh#396 has been "pull-was-merged".
+  failed_builds: 0
+  files: 1
+  hoc: 2
+  issue: 396
+  repository: 23238769
+  succeeded_builds: 8
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-12-04 06:00:41.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783943
+  _job: 49059347138
+  _time: 2026-12-13 03:13:42.305412154 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: update-remaining-maven-dependencies
+  comments: 0
+  comments_appreciated: 0
+  comments_by_author: 0
+  comments_by_reviewers: 0
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-jdbc#513 has been "pull-was-merged".
+  failed_builds: 0
+  files: 1
+  hoc: 9
+  issue: 513
+  repository: 12587702
+  succeeded_builds: 8
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-11-26 12:16:48.000000000 Z
+  where: github
+  who: 526301
+- _id: 783944
+  _job: 49059347138
+  _time: 2026-12-13 03:13:49.479055581 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/crate-ci-typos-1.x
+  comments: 0
+  comments_appreciated: 0
+  comments_by_author: 0
+  comments_by_reviewers: 0
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-immutable#163 has been "pull-was-merged".
+  failed_builds: 0
+  files: 1
+  hoc: 2
+  issue: 163
+  repository: 16403286
+  succeeded_builds: 10
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-12-01 23:14:41.000000000 Z
+  where: github
+  who: 526301
+- _id: 783945
+  _job: 49059347138
+  _time: 2026-12-13 03:13:57.824364299 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: '921'
+  comments: 1
+  comments_appreciated: 0
+  comments_by_author: 1
+  comments_by_reviewers: 0
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-parent#935 has been "pull-was-merged".
+  failed_builds: 0
+  files: 12
+  hoc: 42
+  issue: 935
+  repository: 12590813
+  review: 2026-11-11 03:31:52.000000000 Z
+  succeeded_builds: 11
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-12-06 23:38:47.000000000 Z
+  where: github
+  who: 526301
+- _id: 783946
+  _job: 49059347138
+  _time: 2026-12-13 03:14:11.539825265 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/crate-ci-typos-1.x
+  comments: 3
+  comments_appreciated: 1
+  comments_by_author: 0
+  comments_by_reviewers: 3
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-urn#140 has been "pull-was-merged".
+  failed_builds: 0
+  files: 1
+  hoc: 2
+  issue: 140
+  repository: 12589424
+  review: 2026-12-01 09:05:16.000000000 Z
+  succeeded_builds: 10
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-12-01 09:23:38.000000000 Z
+  where: github
+  who: 8086956
+- _id: 783947
+  _job: 49059347138
+  _time: 2026-12-13 03:14:31.585453577 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: '485'
+  comments: 0
+  comments_appreciated: 0
+  comments_by_author: 0
+  comments_by_reviewers: 0
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-aspects#487 has been "pull-was-merged".
+  failed_builds: 0
+  files: 3
+  hoc: 39
+  issue: 487
+  repository: 12590126
+  review: 2026-11-11 03:43:23.000000000 Z
+  succeeded_builds: 8
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-11-26 10:18:54.000000000 Z
+  where: github
+  who: 526301
+- _id: 783948
+  _job: 49059347138
+  _time: 2026-12-13 03:14:39.993697498 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/java
+  comments: 3
+  comments_appreciated: 1
+  comments_by_author: 0
+  comments_by_reviewers: 3
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-xml#594 has been "pull-was-merged".
+  failed_builds: 0
+  files: 1
+  hoc: 2
+  issue: 594
+  repository: 13717355
+  review: 2026-12-02 17:03:40.000000000 Z
+  succeeded_builds: 12
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-12-02 20:13:05.000000000 Z
+  where: github
+  who: 8086956
+- _id: 783949
+  _job: 49059347138
+  _time: 2026-12-13 03:14:59.516012793 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/org.codehaus.mojo-build-helper-maven-plugin-3.x
+  comments: 3
+  comments_appreciated: 1
+  comments_by_author: 0
+  comments_by_reviewers: 3
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-dynamodb-maven-plugin#383 has been "pull-was-merged".
+  failed_builds: 0
+  files: 4
+  hoc: 8
+  issue: 383
+  repository: 12947626
+  review: 2026-11-30 16:34:48.000000000 Z
+  succeeded_builds: 8
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-11-30 16:43:33.000000000 Z
+  where: github
+  who: 8086956
+- _id: 783950
+  _job: 49059347138
+  _time: 2026-12-13 03:15:13.461356809 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/crate-ci-typos-1.x
+  comments: 0
+  comments_appreciated: 0
+  comments_by_author: 0
+  comments_by_reviewers: 0
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-maven-plugin#312 has been "pull-was-merged".
+  failed_builds: 0
+  files: 1
+  hoc: 2
+  issue: 312
+  repository: 12591138
+  succeeded_builds: 10
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-12-01 20:41:47.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783951
+  _job: 49059347138
+  _time: 2026-12-13 03:15:21.261229860 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/crate-ci-typos-1.x
+  comments: 0
+  comments_appreciated: 0
+  comments_by_author: 0
+  comments_by_reviewers: 0
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-maven-skin#177 has been "pull-was-merged".
+  failed_builds: 0
+  files: 1
+  hoc: 2
+  issue: 177
+  repository: 12591347
+  succeeded_builds: 10
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-12-01 22:05:40.000000000 Z
+  where: github
+  who: 526301
+- _id: 783952
+  _job: 49059347138
+  _time: 2026-12-13 03:15:31.886286304 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/crate-ci-typos-1.x
+  comments: 0
+  comments_appreciated: 0
+  comments_by_author: 0
+  comments_by_reviewers: 0
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-email#171 has been "pull-was-merged".
+  failed_builds: 0
+  files: 1
+  hoc: 2
+  issue: 171
+  repository: 25780072
+  succeeded_builds: 10
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-12-01 16:41:00.000000000 Z
+  where: github
+  who: 29139614
+- _id: 783953
+  _job: 49059347138
+  _time: 2026-12-13 03:15:41.417503457 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/org.codehaus.mojo-build-helper-maven-plugin-3.x
+  comments: 3
+  comments_appreciated: 1
+  comments_by_author: 0
+  comments_by_reviewers: 3
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-mysql-maven-plugin#335 has been "pull-was-merged".
+  failed_builds: 0
+  files: 4
+  hoc: 8
+  issue: 335
+  repository: 13359002
+  review: 2026-11-30 08:34:07.000000000 Z
+  succeeded_builds: 8
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-11-30 08:46:11.000000000 Z
+  where: github
+  who: 8086956
