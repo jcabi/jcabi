@@ -3,10 +3,10 @@
   cycles: 1
   deleted: 8
   inserted: 8
-  seconds: 827.87891364
+  seconds: 827.59319522
   version: 0.61.1
   what: judges-summary
-  when: 2026-12-20 06:54:04.847988739 Z
+  when: 2026-12-20 13:49:37.477524656 Z
 - _id: 135
   _job: 16435
   _time: 2025-03-31 16:17:47.672268783 Z
@@ -75203,7 +75203,7 @@
   assignees_were_scanned: 0
   closures_were_checked: 0
   earliest_issue_was_found: 1
-  events_were_scanned: 24101701243
+  events_were_scanned: 30749928156
   issues_were_scanned: 0
   labels_were_scanned: 0
   latest_issue_was_found: 243
@@ -76672,9 +76672,9 @@
   _time: 2026-07-06 16:35:51.094397814 Z
   _version: 0.19.9/0.60.2/0.17.17
   assignees_were_scanned: 0
-  closures_were_checked: 244
+  closures_were_checked: 0
   earliest_issue_was_found: 1
-  events_were_scanned: 30675606785
+  events_were_scanned: 30748154109
   issues_were_scanned: 0
   labels_were_scanned: 0
   latest_issue_was_found: 194
@@ -77081,9 +77081,9 @@
   _time: 2026-07-07 21:50:22.534597389 Z
   _version: 0.19.9/0.60.2/0.17.17
   assignees_were_scanned: 0
-  closures_were_checked: 0
+  closures_were_checked: 677
   earliest_issue_was_found: 1
-  events_were_scanned: 30692159516
+  events_were_scanned: 24142666802
   issues_were_scanned: 0
   labels_were_scanned: 0
   latest_issue_was_found: 573
@@ -77178,7 +77178,7 @@
   assignees_were_scanned: 0
   closures_were_checked: 0
   earliest_issue_was_found: 1
-  events_were_scanned: 30695400641
+  events_were_scanned: 30740977335
   issues_were_scanned: 0
   labels_were_scanned: 0
   latest_issue_was_found: 39
@@ -77301,7 +77301,7 @@
   assignees_were_scanned: 0
   closures_were_checked: 0
   earliest_issue_was_found: 116
-  events_were_scanned: 24089904420
+  events_were_scanned: 30728789528
   issues_were_scanned: 0
   labels_were_scanned: 0
   latest_issue_was_found: 224
@@ -77391,7 +77391,7 @@
   assignees_were_scanned: 0
   closures_were_checked: 0
   earliest_issue_was_found: 1
-  events_were_scanned: 30717833450
+  events_were_scanned: 30750238314
   issues_were_scanned: 0
   labels_were_scanned: 0
   latest_issue_was_found: 268
@@ -77442,7 +77442,7 @@
   _job: 29035274564
   _time: 2026-07-09 16:59:47.524231117 Z
   _version: 0.19.9/0.60.2/0.17.17
-  assignees_were_scanned: 0
+  assignees_were_scanned: 1177
   closures_were_checked: 0
   earliest_issue_was_found: 1
   events_were_scanned: 30559591127
@@ -95514,6 +95514,7 @@
   composite: 22.257
   ffact: 141
   since: *913
+  tombstone: 2026-12-20 06:54:39.400258595 Z
   total_builds_ran: 2740
   total_commits_pushed: 44
   total_hoc_committed: 511
@@ -210456,7 +210457,7 @@
   succeeded_builds: 10
   suggestions: 0
   what: pull-was-merged
-  when: 2026-12-19 23:05:31.000000000 Z
+  when: &2923 2026-12-19 23:05:31.000000000 Z
   where: github
   who: 29139614
 - _id: 784683
@@ -210504,7 +210505,7 @@
   succeeded_builds: 12
   suggestions: 0
   what: pull-was-merged
-  when: 2026-12-19 22:58:32.000000000 Z
+  when: &2924 2026-12-19 22:58:32.000000000 Z
   where: github
   who: 29139614
 - _id: 784686
@@ -210561,6 +210562,8 @@
   _job: 50592222763
   _time: 2026-12-20 06:42:02.543515396 Z
   _version: 0.19.16/0.61.1/0.17.23
+  composite: 78.571
+  ffact: 141
   since: *2922
   total_builds_ran: 2314
   total_commits_pushed: 85
@@ -210588,6 +210591,7 @@
   hoc: 2
   issue: 966
   repository: 12590813
+  review_comments: 0
   succeeded_builds: 8
   suggestions: 0
   what: pull-was-merged
@@ -210704,3 +210708,61 @@
   when: 2026-12-20 06:52:52.026863766 Z
   where: github
   who: 26129900
+- _id: 784702
+  _job: 119858
+  _time: 2026-12-20 06:54:36.912906050 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 0
+  details: The pull request jcabi/jcabi-ssh#399 with 2 HoC created by @renovate[bot]
+    was merged by @renovate[bot] after 2d4h of being in review and 0 comments.
+  hoc: 2
+  issue: 399
+  merger: 29139614
+  repository: 23238769
+  review_comments: 0
+  seconds: 189070
+  what: code-was-contributed
+  when: *2923
+  where: github
+  who: 29139614
+- _id: 784703
+  _job: 119858
+  _time: 2026-12-20 06:54:37.582447390 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  comments: 0
+  details: The pull request jcabi/jcabi-xml#603 with 2 HoC created by @renovate[bot]
+    was merged by @renovate[bot] after 1w of being in review and 0 comments.
+  hoc: 2
+  issue: 603
+  merger: 29139614
+  repository: 13717355
+  review_comments: 0
+  seconds: 664892
+  what: code-was-contributed
+  when: *2924
+  where: github
+  who: 29139614
+- _id: 784704
+  _job: 50631958282
+  _time: 2026-12-20 13:39:31.144104010 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/jackson-monorepo
+  comments: 2
+  comments_appreciated: 1
+  comments_by_author: 0
+  comments_by_reviewers: 2
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-http#696 has been "pull-was-merged".
+  failed_builds: 0
+  files: 1
+  hoc: 4
+  issue: 696
+  repository: 16312153
+  review: 2026-12-16 16:33:09.000000000 Z
+  succeeded_builds: 11
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-12-20 10:50:00.000000000 Z
+  where: github
+  who: 29139614
