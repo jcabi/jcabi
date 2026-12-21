@@ -2,12 +2,12 @@
 - added: 8
   cycles: 1
   deleted: 8
-  error: 'Judge eliminate-ghosts stopped by timeout after 2m22s: execution expired'
+  error: deadlock; recursive locking
   inserted: 8
-  seconds: 900.264339741
+  seconds: 871.913648432
   version: 0.61.1
   what: judges-summary
-  when: 2026-12-20 22:51:12.704281919 Z
+  when: 2026-12-21 02:37:48.361886898 Z
 - _id: 135
   _job: 16435
   _time: 2025-03-31 16:17:47.672268783 Z
@@ -4715,19 +4715,6 @@
   when: 2025-08-11 12:34:40.000000000 Z
   where: github
   who: 29793349
-- _id: 478449
-  _job: 32718
-  _time: 2025-08-11 19:50:49.328390541 Z
-  _version: 0.14.7/0.52.2/0.15.9!0.15.10
-  branch: renovate/ubuntu-24.x
-  details: The pull jcabi/jcabi-latex-maven-plugin#36 has been opened by @renovate[bot].
-  is_human: 0
-  issue: 36
-  repository: 20635353
-  what: pull-was-opened
-  when: 2024-09-27 02:24:04.000000000 Z
-  where: github
-  who: 29139614
 - _id: 478451
   _job: 32718
   _time: 2025-08-11 19:50:49.859338850 Z
@@ -25420,8 +25407,7 @@
   - '1'
   - 24-26
   - '28'
-  - 30-35
-  - '37'
+  - 30-37
   - '39'
   repository: 20635353
   what: tombstone
@@ -30878,34 +30864,6 @@
   repository: 19194296
   what: pull-was-opened
   when: 2026-05-07 14:15:42.000000000 Z
-  where: github
-  who: 29139614
-- _id: 767015
-  _job: 25504253573
-  _time: 2026-05-07 15:09:44.375255148 Z
-  _version: 0.19.9/0.60.2/0.17.17
-  branch: renovate/ubuntu-24.x
-  comments: 0
-  comments_appreciated: 0
-  comments_by_author: 0
-  comments_by_reviewers: 0
-  comments_resolved: 0
-  comments_to_code: 0
-  details: The pull request jcabi/jcabi-latex-maven-plugin#36 has been closed by @renovate[bot],
-    with 6 HoC and 0 comments.
-  event_id: 9190199872
-  event_type: PullRequestEvent
-  failed_builds: 8
-  files: 3
-  hoc: 6
-  is_human: 0
-  issue: 36
-  repository: 20635353
-  reviews: 0
-  succeeded_builds: 0
-  suggestions: 0
-  what: pull-was-closed
-  when: 2026-04-08 20:33:19.000000000 Z
   where: github
   who: 29139614
 - _id: 767016
@@ -51705,6 +51663,7 @@
   - '217'
   - '232'
   - '241'
+  - '254'
   - '412'
   - '419'
   - '421'
@@ -68951,8 +68910,7 @@
   _version: 0.19.13/0.60.4/0.17.17
   issues:
   - '1'
-  - '25'
-  - '27'
+  - 25-27
   - 30-31
   - 33-35
   - '38'
@@ -74044,7 +74002,7 @@
   issues_were_scanned: 0
   labels_were_scanned: 0
   latest_issue_was_found: 137
-  merges_were_scanned: 169
+  merges_were_scanned: 0
   min_issue_was_found: 72
   min_pull_was_found: 0
   repository: 12587970
@@ -75272,7 +75230,7 @@
   assignees_were_scanned: 0
   closures_were_checked: 0
   earliest_issue_was_found: 1
-  events_were_scanned: 30508319779
+  events_were_scanned: 30797893830
   labels_were_scanned: 0
   latest_issue_was_found: 86
   merges_were_scanned: 0
@@ -76470,7 +76428,7 @@
   assignees_were_scanned: 0
   closures_were_checked: 0
   earliest_issue_was_found: 1
-  events_were_scanned: 30685451916
+  events_were_scanned: 30797636964
   issues_were_scanned: 0
   labels_were_scanned: 0
   latest_issue_was_found: 316
@@ -76506,7 +76464,7 @@
   assignees_were_scanned: 0
   closures_were_checked: 244
   earliest_issue_was_found: 1
-  events_were_scanned: 30763015791
+  events_were_scanned: 30807052192
   issues_were_scanned: 0
   labels_were_scanned: 0
   latest_issue_was_found: 194
@@ -76915,11 +76873,11 @@
   assignees_were_scanned: 0
   closures_were_checked: 0
   earliest_issue_was_found: 1
-  events_were_scanned: 30790151571
+  events_were_scanned: 30797369850
   issues_were_scanned: 0
   labels_were_scanned: 0
   latest_issue_was_found: 573
-  merges_were_scanned: 639
+  merges_were_scanned: 0
   min_issue_was_found: 166
   min_pull_was_found: 0
   repository: 16312153
@@ -77097,7 +77055,7 @@
   assignees_were_scanned: 0
   closures_were_checked: 0
   earliest_issue_was_found: 1
-  events_were_scanned: 30699952503
+  events_were_scanned: 30803041086
   issues_were_scanned: 0
   labels_were_scanned: 0
   latest_issue_was_found: 365
@@ -77115,11 +77073,11 @@
   assignees_were_scanned: 0
   closures_were_checked: 0
   earliest_issue_was_found: 1
-  events_were_scanned: 30794800180
+  events_were_scanned: 30805419696
   issues_were_scanned: 0
   labels_were_scanned: 0
   latest_issue_was_found: 460
-  merges_were_scanned: 562
+  merges_were_scanned: 0
   min_issue_was_found: 177
   min_pull_was_found: 0
   repository: 13717355
@@ -77133,11 +77091,11 @@
   assignees_were_scanned: 0
   closures_were_checked: 0
   earliest_issue_was_found: 116
-  events_were_scanned: 30787946826
+  events_were_scanned: 30796321076
   issues_were_scanned: 0
   labels_were_scanned: 0
   latest_issue_was_found: 224
-  merges_were_scanned: 315
+  merges_were_scanned: 0
   min_issue_was_found: 52
   min_pull_was_found: 0
   repository: 12262782
@@ -77155,7 +77113,7 @@
   issues_were_scanned: 0
   labels_were_scanned: 0
   latest_issue_was_found: 422
-  merges_were_scanned: 607
+  merges_were_scanned: 0
   min_issue_was_found: 90
   min_pull_was_found: 530
   repository: 12589687
@@ -77173,7 +77131,7 @@
   issues_were_scanned: 0
   labels_were_scanned: 0
   latest_issue_was_found: 433
-  merges_were_scanned: 581
+  merges_were_scanned: 0
   min_issue_was_found: 374
   min_pull_was_found: 0
   repository: 14093966
@@ -77187,7 +77145,7 @@
   assignees_were_scanned: 0
   closures_were_checked: 0
   earliest_issue_was_found: 1
-  events_were_scanned: 30781581706
+  events_were_scanned: 30795800324
   issues_were_scanned: 0
   labels_were_scanned: 0
   latest_issue_was_found: 135
@@ -77205,7 +77163,7 @@
   assignees_were_scanned: 0
   closures_were_checked: 0
   earliest_issue_was_found: 1
-  events_were_scanned: 30763266949
+  events_were_scanned: 30809111252
   issues_were_scanned: 0
   labels_were_scanned: 0
   latest_issue_was_found: 486
@@ -77259,7 +77217,7 @@
   assignees_were_scanned: 0
   closures_were_checked: 0
   earliest_issue_was_found: 1
-  events_were_scanned: 30786572679
+  events_were_scanned: 30802361095
   issues_were_scanned: 0
   labels_were_scanned: 0
   latest_issue_was_found: 71
@@ -77274,14 +77232,14 @@
   _job: 29035274564
   _time: 2026-07-09 16:59:47.524231117 Z
   _version: 0.19.9/0.60.2/0.17.17
-  assignees_were_scanned: 1349
+  assignees_were_scanned: 1481
   closures_were_checked: 0
   earliest_issue_was_found: 1
   events_were_scanned: 30782031976
   issues_were_scanned: 0
   labels_were_scanned: 0
   latest_issue_was_found: 1806
-  merges_were_scanned: 2036
+  merges_were_scanned: 0
   min_issue_was_found: 1039
   min_pull_was_found: 0
   repository: 14204295
@@ -77299,7 +77257,7 @@
   issues_were_scanned: 0
   labels_were_scanned: 0
   latest_issue_was_found: 98
-  merges_were_scanned: 78
+  merges_were_scanned: 0
   min_issue_was_found: 0
   min_pull_was_found: 0
   repository: 25780072
@@ -77313,7 +77271,7 @@
   assignees_were_scanned: 0
   closures_were_checked: 0
   earliest_issue_was_found: 1
-  events_were_scanned: 24117830877
+  events_were_scanned: 30801472385
   issues_were_scanned: 0
   labels_were_scanned: 0
   latest_issue_was_found: 691
@@ -210717,18 +210675,6 @@
   when: 2017-11-11 14:03:07.000000000 Z
   where: github
   who: 7163641
-- _id: 784716
-  _job: 50664397221
-  _time: 2026-12-20 18:51:51.255727700 Z
-  _version: 0.19.16/0.61.1/0.17.23
-  branch: badge-javadoc
-  details: The missing pull jcabi/jcabi-aspects#254 has been opened by @valery1707.
-  issue: 254
-  repository: 12590126
-  what: pull-was-opened
-  when: 2017-11-16 09:37:29.000000000 Z
-  where: github
-  who: 83507
 - _id: 784717
   _job: 50664397221
   _time: 2026-12-20 18:51:52.202262519 Z
@@ -211519,18 +211465,6 @@
   when: 2026-11-11 02:59:25.000000000 Z
   where: github
   who: 29139614
-- _id: 784784
-  _job: 50664397221
-  _time: 2026-12-20 18:52:48.470063296 Z
-  _version: 0.19.16/0.61.1/0.17.23
-  branch: master
-  details: The missing pull jcabi/jcabi-manifests#26 has been opened by @thecrow69.
-  issue: 26
-  repository: 12584841
-  what: pull-was-opened
-  when: 2015-08-05 14:22:28.000000000 Z
-  where: github
-  who: 6883068
 - _id: 784785
   _job: 50664397221
   _time: 2026-12-20 18:52:49.404849877 Z
@@ -211845,6 +211779,7 @@
   details: The missing pull jcabi/jcabi-email#72 has been opened by @renovate[bot].
   issue: 72
   repository: 25780072
+  tombstone: 2026-12-20 22:52:40.961163295 Z
   what: pull-was-opened
   when: 2023-08-10 20:54:01.000000000 Z
   where: github
@@ -211857,6 +211792,7 @@
   details: The missing pull jcabi/jcabi-email#73 has been opened by @renovate[bot].
   issue: 73
   repository: 25780072
+  tombstone: 2026-12-20 22:52:40.981059450 Z
   what: pull-was-opened
   when: 2023-09-04 14:27:54.000000000 Z
   where: github
@@ -211869,6 +211805,7 @@
   details: The missing pull jcabi/jcabi-email#74 has been opened by @renovate[bot].
   issue: 74
   repository: 25780072
+  tombstone: 2026-12-20 22:52:41.000879492 Z
   what: pull-was-opened
   when: 2023-09-14 16:27:09.000000000 Z
   where: github
@@ -211881,6 +211818,7 @@
   details: The missing pull jcabi/jcabi-email#75 has been opened by @renovate[bot].
   issue: 75
   repository: 25780072
+  tombstone: 2026-12-20 22:52:41.020581878 Z
   what: pull-was-opened
   when: 2023-11-29 15:50:30.000000000 Z
   where: github
@@ -211893,6 +211831,7 @@
   details: The missing pull jcabi/jcabi-email#76 has been opened by @renovate[bot].
   issue: 76
   repository: 25780072
+  tombstone: 2026-12-20 22:52:41.055007664 Z
   what: pull-was-opened
   when: 2023-12-21 10:39:27.000000000 Z
   where: github
@@ -211905,6 +211844,7 @@
   details: The missing pull jcabi/jcabi-email#77 has been opened by @renovate[bot].
   issue: 77
   repository: 25780072
+  tombstone: 2026-12-20 22:52:41.080107026 Z
   what: pull-was-opened
   when: 2024-01-08 19:36:15.000000000 Z
   where: github
@@ -211917,6 +211857,7 @@
   details: The missing pull jcabi/jcabi-email#78 has been opened by @renovate[bot].
   issue: 78
   repository: 25780072
+  tombstone: 2026-12-20 22:52:41.136077645 Z
   what: pull-was-opened
   when: 2024-01-17 20:00:56.000000000 Z
   where: github
@@ -212141,58 +212082,13 @@
   hoc: 10
   issue: 599
   repository: 12589687
+  review_comments: 0
   succeeded_builds: 8
   suggestions: 0
   what: pull-was-merged
   when: 2026-11-05 10:09:57.000000000 Z
   where: github
   who: 526301
-- _id: 784836
-  _job: 50689338929
-  _time: 2026-12-20 22:40:10.746628827 Z
-  _version: 0.19.16/0.61.1/0.17.23
-  branch: badge-javadoc
-  comments: 3
-  comments_appreciated: 0
-  comments_by_author: 0
-  comments_by_reviewers: 3
-  comments_resolved: 0
-  comments_to_code: 0
-  details: Apparently, jcabi/jcabi-aspects#254 has been "pull-was-merged".
-  failed_builds: 0
-  files: 1
-  hoc: 2
-  issue: 254
-  repository: 12590126
-  succeeded_builds: 0
-  suggestions: 0
-  what: pull-was-merged
-  when: 2017-11-16 10:49:15.000000000 Z
-  where: github
-  who: 526301
-- _id: 784837
-  _job: 50689338929
-  _time: 2026-12-20 22:40:19.593639634 Z
-  _version: 0.19.16/0.61.1/0.17.23
-  branch: master
-  comments: 24
-  comments_appreciated: 0
-  comments_by_author: 3
-  comments_by_reviewers: 21
-  comments_resolved: 0
-  comments_to_code: 0
-  details: Apparently, jcabi/jcabi-manifests#26 has been "pull-was-merged".
-  failed_builds: 0
-  files: 1
-  hoc: 20
-  issue: 26
-  repository: 12584841
-  succeeded_builds: 0
-  suggestions: 0
-  what: pull-was-merged
-  when: 2015-08-07 19:03:41.000000000 Z
-  where: github
-  who: 8086956
 - _id: 784838
   _job: 50689338929
   _time: 2026-12-20 22:40:30.355175828 Z
@@ -212211,6 +212107,7 @@
   issue: 109
   repository: 12589424
   review: 2026-10-18 02:35:56.000000000 Z
+  review_comments: 0
   succeeded_builds: 10
   suggestions: 0
   what: pull-was-merged
@@ -212229,6 +212126,7 @@
   comments_resolved: 0
   comments_to_code: 0
   details: Apparently, jcabi/jcabi-email#72 has been "pull-was-merged".
+  done: 2026-12-20 22:52:40.941801845 Z
   failed_builds: 0
   files: 3
   hoc: 6
@@ -212236,6 +212134,7 @@
   repository: 25780072
   succeeded_builds: 0
   suggestions: 0
+  tombstone: 2026-12-20 22:52:49.695005571 Z
   what: pull-was-merged
   when: 2023-08-10 21:31:38.000000000 Z
   where: github
@@ -212257,6 +212156,7 @@
   hoc: 2
   issue: 508
   repository: 12587702
+  review_comments: 0
   succeeded_builds: 7
   suggestions: 0
   what: pull-was-merged
@@ -212281,6 +212181,7 @@
   issue: 574
   repository: 14093966
   review: 2026-11-10 02:25:27.000000000 Z
+  review_comments: 0
   succeeded_builds: 8
   suggestions: 0
   what: pull-was-merged
@@ -212305,6 +212206,7 @@
   issue: 552
   repository: 13717355
   review: 2026-10-18 16:43:52.000000000 Z
+  review_comments: 0
   succeeded_builds: 12
   suggestions: 0
   what: pull-was-merged
@@ -212329,6 +212231,7 @@
   issue: 308
   repository: 12262782
   review: 2026-11-06 19:27:08.000000000 Z
+  review_comments: 0
   succeeded_builds: 9
   suggestions: 0
   what: pull-was-merged
@@ -212352,6 +212255,7 @@
   hoc: 10
   issue: 601
   repository: 12589687
+  review_comments: 0
   succeeded_builds: 8
   suggestions: 0
   what: pull-was-merged
@@ -212376,6 +212280,7 @@
   issue: 385
   repository: 13624455
   review: 2026-10-18 16:38:09.000000000 Z
+  review_comments: 0
   succeeded_builds: 10
   suggestions: 0
   what: pull-was-merged
@@ -212399,6 +212304,7 @@
   hoc: 60
   issue: 136
   repository: 12589424
+  review_comments: 0
   succeeded_builds: 7
   suggestions: 0
   what: pull-was-merged
@@ -212417,6 +212323,7 @@
   comments_resolved: 0
   comments_to_code: 0
   details: Apparently, jcabi/jcabi-email#73 has been "pull-was-merged".
+  done: 2026-12-20 22:52:40.963242876 Z
   failed_builds: 0
   files: 4
   hoc: 8
@@ -212424,6 +212331,7 @@
   repository: 25780072
   succeeded_builds: 0
   suggestions: 0
+  tombstone: 2026-12-20 22:52:49.702423783 Z
   what: pull-was-merged
   when: 2023-09-04 15:00:42.000000000 Z
   where: github
@@ -212445,6 +212353,7 @@
   hoc: 2
   issue: 509
   repository: 12587702
+  review_comments: 0
   succeeded_builds: 10
   suggestions: 0
   what: pull-was-merged
@@ -212469,6 +212378,7 @@
   issue: 575
   repository: 14093966
   review: 2026-11-10 02:25:23.000000000 Z
+  review_comments: 0
   succeeded_builds: 10
   suggestions: 0
   what: pull-was-merged
@@ -212493,6 +212403,7 @@
   issue: 553
   repository: 13717355
   review: 2026-10-24 16:45:11.000000000 Z
+  review_comments: 0
   succeeded_builds: 12
   suggestions: 0
   what: pull-was-merged
@@ -212517,6 +212428,7 @@
   issue: 309
   repository: 12262782
   review: 2026-11-06 20:38:54.000000000 Z
+  review_comments: 0
   succeeded_builds: 8
   suggestions: 0
   what: pull-was-merged
@@ -212541,6 +212453,7 @@
   issue: 602
   repository: 12589687
   review: 2026-11-06 11:02:12.000000000 Z
+  review_comments: 0
   succeeded_builds: 8
   suggestions: 0
   what: pull-was-merged
@@ -212564,6 +212477,7 @@
   hoc: 2
   issue: 413
   repository: 13624455
+  review_comments: 0
   succeeded_builds: 10
   suggestions: 0
   what: pull-was-merged
@@ -212582,6 +212496,7 @@
   comments_resolved: 0
   comments_to_code: 0
   details: Apparently, jcabi/jcabi-email#74 has been "pull-was-merged".
+  done: 2026-12-20 22:52:40.983017032 Z
   failed_builds: 0
   files: 1
   hoc: 2
@@ -212589,6 +212504,7 @@
   repository: 25780072
   succeeded_builds: 0
   suggestions: 0
+  tombstone: 2026-12-20 22:52:49.709792479 Z
   what: pull-was-merged
   when: 2023-09-14 16:58:15.000000000 Z
   where: github
@@ -212611,6 +212527,7 @@
   issue: 576
   repository: 14093966
   review: 2026-11-10 16:34:55.000000000 Z
+  review_comments: 0
   succeeded_builds: 10
   suggestions: 0
   what: pull-was-merged
@@ -212635,6 +212552,7 @@
   issue: 554
   repository: 13717355
   review: 2026-10-24 16:45:07.000000000 Z
+  review_comments: 0
   succeeded_builds: 12
   suggestions: 0
   what: pull-was-merged
@@ -212658,6 +212576,7 @@
   hoc: 2
   issue: 310
   repository: 12262782
+  review_comments: 0
   succeeded_builds: 9
   suggestions: 0
   what: pull-was-merged
@@ -212682,6 +212601,7 @@
   issue: 603
   repository: 12589687
   review: 2026-11-06 16:25:46.000000000 Z
+  review_comments: 0
   succeeded_builds: 8
   suggestions: 0
   what: pull-was-merged
@@ -212705,6 +212625,7 @@
   hoc: 2
   issue: 414
   repository: 13624455
+  review_comments: 0
   succeeded_builds: 10
   suggestions: 0
   what: pull-was-merged
@@ -212723,6 +212644,7 @@
   comments_resolved: 0
   comments_to_code: 0
   details: Apparently, jcabi/jcabi-email#75 has been "pull-was-merged".
+  done: 2026-12-20 22:52:41.002830506 Z
   failed_builds: 0
   files: 2
   hoc: 4
@@ -212730,6 +212652,7 @@
   repository: 25780072
   succeeded_builds: 0
   suggestions: 0
+  tombstone: 2026-12-20 22:52:49.717091584 Z
   what: pull-was-merged
   when: 2023-11-29 17:09:19.000000000 Z
   where: github
@@ -212752,6 +212675,7 @@
   issue: 578
   repository: 14093966
   review: 2026-11-11 04:44:23.000000000 Z
+  review_comments: 0
   succeeded_builds: 7
   suggestions: 0
   what: pull-was-merged
@@ -212776,6 +212700,7 @@
   issue: 555
   repository: 13717355
   review: 2026-10-26 08:59:35.000000000 Z
+  review_comments: 0
   succeeded_builds: 13
   suggestions: 0
   what: pull-was-merged
@@ -212800,6 +212725,7 @@
   issue: 311
   repository: 12262782
   review: 2026-11-10 02:41:15.000000000 Z
+  review_comments: 0
   succeeded_builds: 9
   suggestions: 0
   what: pull-was-merged
@@ -212824,6 +212750,7 @@
   issue: 604
   repository: 12589687
   review: 2026-11-06 17:05:56.000000000 Z
+  review_comments: 0
   succeeded_builds: 10
   suggestions: 0
   what: pull-was-merged
@@ -212847,6 +212774,7 @@
   hoc: 2
   issue: 415
   repository: 13624455
+  review_comments: 0
   succeeded_builds: 11
   suggestions: 0
   what: pull-was-merged
@@ -212865,6 +212793,7 @@
   comments_resolved: 0
   comments_to_code: 0
   details: Apparently, jcabi/jcabi-email#76 has been "pull-was-merged".
+  done: 2026-12-20 22:52:41.022524742 Z
   failed_builds: 0
   files: 1
   hoc: 2
@@ -212872,6 +212801,7 @@
   repository: 25780072
   succeeded_builds: 0
   suggestions: 0
+  tombstone: 2026-12-20 22:52:49.724574705 Z
   what: pull-was-merged
   when: 2023-12-28 22:43:42.000000000 Z
   where: github
@@ -212893,6 +212823,7 @@
   hoc: 12
   issue: 579
   repository: 14093966
+  review_comments: 0
   succeeded_builds: 8
   suggestions: 0
   what: pull-was-merged
@@ -212917,6 +212848,7 @@
   issue: 556
   repository: 13717355
   review: 2026-10-27 09:13:33.000000000 Z
+  review_comments: 0
   succeeded_builds: 12
   suggestions: 0
   what: pull-was-merged
@@ -212940,6 +212872,7 @@
   hoc: 2
   issue: 312
   repository: 12262782
+  review_comments: 0
   succeeded_builds: 9
   suggestions: 0
   what: pull-was-merged
@@ -212964,6 +212897,7 @@
   issue: 606
   repository: 12589687
   review: 2026-11-06 17:11:16.000000000 Z
+  review_comments: 0
   succeeded_builds: 7
   suggestions: 0
   what: pull-was-merged
@@ -212982,6 +212916,7 @@
   comments_resolved: 0
   comments_to_code: 0
   details: Apparently, jcabi/jcabi-email#77 has been "pull-was-merged".
+  done: 2026-12-20 22:52:41.057867162 Z
   failed_builds: 0
   files: 1
   hoc: 2
@@ -212989,6 +212924,7 @@
   repository: 25780072
   succeeded_builds: 0
   suggestions: 0
+  tombstone: 2026-12-20 22:52:49.731925843 Z
   what: pull-was-merged
   when: 2024-01-08 20:53:38.000000000 Z
   where: github
@@ -213010,6 +212946,7 @@
   hoc: 2
   issue: 580
   repository: 14093966
+  review_comments: 0
   succeeded_builds: 10
   suggestions: 0
   what: pull-was-merged
@@ -213033,6 +212970,7 @@
   hoc: 109
   issue: 560
   repository: 13717355
+  review_comments: 0
   succeeded_builds: 10
   suggestions: 0
   what: pull-was-merged
@@ -213056,6 +212994,7 @@
   hoc: 2
   issue: 314
   repository: 12262782
+  review_comments: 0
   succeeded_builds: 9
   suggestions: 0
   what: pull-was-merged
@@ -213080,6 +213019,7 @@
   issue: 607
   repository: 12589687
   review: 2026-11-06 17:41:03.000000000 Z
+  review_comments: 0
   succeeded_builds: 7
   suggestions: 0
   what: pull-was-merged
@@ -213098,6 +213038,7 @@
   comments_resolved: 0
   comments_to_code: 0
   details: Apparently, jcabi/jcabi-email#78 has been "pull-was-closed".
+  done: 2026-12-20 22:52:41.115107860 Z
   failed_builds: 0
   files: 2
   hoc: 4
@@ -213105,6 +213046,7 @@
   repository: 25780072
   succeeded_builds: 0
   suggestions: 0
+  tombstone: 2026-12-20 22:52:49.738263955 Z
   what: pull-was-closed
   when: 2025-12-11 22:12:46.000000000 Z
   where: github
@@ -213127,6 +213069,7 @@
   issue: 581
   repository: 14093966
   review: 2026-11-12 02:22:43.000000000 Z
+  review_comments: 0
   succeeded_builds: 8
   suggestions: 0
   what: pull-was-merged
@@ -213150,6 +213093,7 @@
   hoc: 6
   issue: 562
   repository: 13717355
+  review_comments: 0
   succeeded_builds: 11
   suggestions: 0
   what: pull-was-merged
@@ -213174,9 +213118,951 @@
   issue: 315
   repository: 12262782
   review: 2026-11-12 02:44:06.000000000 Z
+  review_comments: 0
   succeeded_builds: 8
   suggestions: 0
   what: pull-was-merged
   when: 2026-11-12 02:54:03.000000000 Z
   where: github
   who: 29139614
+- _id: 784880
+  _job: 50713785761
+  _time: 2026-12-21 02:27:01.532323308 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/slf4j-monorepo
+  comments: 3
+  comments_appreciated: 1
+  comments_by_author: 0
+  comments_by_reviewers: 3
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-email#79 has been "pull-was-merged".
+  failed_builds: 0
+  files: 1
+  hoc: 2
+  issue: 79
+  repository: 25780072
+  succeeded_builds: 0
+  suggestions: 0
+  what: pull-was-merged
+  when: 2024-02-06 02:01:33.000000000 Z
+  where: github
+  who: 8086956
+- _id: 784881
+  _job: 50713785761
+  _time: 2026-12-21 02:27:11.497354026 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/aws-java-sdk-v2-monorepo
+  comments: 0
+  comments_appreciated: 0
+  comments_by_author: 0
+  comments_by_reviewers: 0
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-dynamo#608 has been "pull-was-merged".
+  failed_builds: 0
+  files: 1
+  hoc: 10
+  issue: 608
+  repository: 12589687
+  succeeded_builds: 8
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-11-07 05:43:01.000000000 Z
+  where: github
+  who: 29139614
+- _id: 784882
+  _job: 50713785761
+  _time: 2026-12-21 02:27:23.743520414 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/org.apache.commons-commons-lang3-3.x
+  comments: 3
+  comments_appreciated: 1
+  comments_by_author: 0
+  comments_by_reviewers: 3
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-s3#582 has been "pull-was-merged".
+  failed_builds: 0
+  files: 1
+  hoc: 2
+  issue: 582
+  repository: 14093966
+  review: 2026-11-12 02:22:40.000000000 Z
+  succeeded_builds: 8
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-11-12 03:07:32.000000000 Z
+  where: github
+  who: 8086956
+- _id: 784883
+  _job: 50713785761
+  _time: 2026-12-21 02:27:41.635624784 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/reviewdog-action-actionlint-1.x
+  comments: 1
+  comments_appreciated: 0
+  comments_by_author: 0
+  comments_by_reviewers: 1
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-xml#563 has been "pull-was-merged".
+  failed_builds: 0
+  files: 1
+  hoc: 2
+  issue: 563
+  repository: 13717355
+  review: 2026-10-31 14:11:28.000000000 Z
+  succeeded_builds: 12
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-10-31 14:11:31.000000000 Z
+  where: github
+  who: 526301
+- _id: 784884
+  _job: 50713785761
+  _time: 2026-12-21 02:27:58.023208741 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/reviewdog-action-actionlint-1.x
+  comments: 0
+  comments_appreciated: 0
+  comments_by_author: 0
+  comments_by_reviewers: 0
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-log#316 has been "pull-was-merged".
+  failed_builds: 0
+  files: 1
+  hoc: 2
+  issue: 316
+  repository: 12262782
+  succeeded_builds: 9
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-11-13 01:38:04.000000000 Z
+  where: github
+  who: 29139614
+- _id: 784885
+  _job: 50713785761
+  _time: 2026-12-21 02:28:10.001183155 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/com.jcabi-jcabi-1.x
+  comments: 3
+  comments_appreciated: 1
+  comments_by_author: 0
+  comments_by_reviewers: 3
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-email#80 has been "pull-was-merged".
+  failed_builds: 0
+  files: 1
+  hoc: 2
+  issue: 80
+  repository: 25780072
+  succeeded_builds: 0
+  suggestions: 0
+  what: pull-was-merged
+  when: 2024-02-23 13:47:19.000000000 Z
+  where: github
+  who: 8086956
+- _id: 784886
+  _job: 50713785761
+  _time: 2026-12-21 02:28:14.455756002 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/reviewdog-action-actionlint-1.x
+  comments: 3
+  comments_appreciated: 1
+  comments_by_author: 0
+  comments_by_reviewers: 3
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-dynamo#609 has been "pull-was-merged".
+  failed_builds: 0
+  files: 1
+  hoc: 2
+  issue: 609
+  repository: 12589687
+  review: 2026-11-07 16:20:32.000000000 Z
+  succeeded_builds: 10
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-11-07 16:40:48.000000000 Z
+  where: github
+  who: 8086956
+- _id: 784887
+  _job: 50713785761
+  _time: 2026-12-21 02:28:34.009858244 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/reviewdog-action-actionlint-1.x
+  comments: 3
+  comments_appreciated: 1
+  comments_by_author: 0
+  comments_by_reviewers: 3
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-s3#583 has been "pull-was-merged".
+  failed_builds: 0
+  files: 1
+  hoc: 2
+  issue: 583
+  repository: 14093966
+  review: 2026-11-12 16:52:59.000000000 Z
+  succeeded_builds: 10
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-11-12 18:24:18.000000000 Z
+  where: github
+  who: 8086956
+- _id: 784888
+  _job: 50713785761
+  _time: 2026-12-21 02:28:52.760349278 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: '564'
+  comments: 0
+  comments_appreciated: 0
+  comments_by_author: 0
+  comments_by_reviewers: 0
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-xml#565 has been "pull-was-merged".
+  failed_builds: 0
+  files: 2
+  hoc: 16
+  issue: 565
+  repository: 13717355
+  review: 2026-10-31 23:40:42.000000000 Z
+  succeeded_builds: 10
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-10-31 23:55:24.000000000 Z
+  where: github
+  who: 526301
+- _id: 784889
+  _job: 50713785761
+  _time: 2026-12-21 02:29:06.722932303 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: update-maven-ci-java-25
+  comments: 0
+  comments_appreciated: 0
+  comments_by_author: 0
+  comments_by_reviewers: 0
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-log#317 has been "pull-was-merged".
+  failed_builds: 0
+  files: 1
+  hoc: 2
+  issue: 317
+  repository: 12262782
+  succeeded_builds: 9
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-11-15 04:11:42.000000000 Z
+  where: github
+  who: 526301
+- _id: 784890
+  _job: 50713785761
+  _time: 2026-12-21 02:29:19.596509275 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/aws-java-sdk-v2-monorepo
+  comments: 3
+  comments_appreciated: 1
+  comments_by_author: 0
+  comments_by_reviewers: 3
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-dynamo#610 has been "pull-was-merged".
+  failed_builds: 0
+  files: 1
+  hoc: 10
+  issue: 610
+  repository: 12589687
+  review: 2026-11-10 02:48:58.000000000 Z
+  succeeded_builds: 8
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-11-10 05:08:17.000000000 Z
+  where: github
+  who: 29139614
+- _id: 784891
+  _job: 50713785761
+  _time: 2026-12-21 02:29:28.524850376 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/aws-java-sdk-v2-monorepo
+  comments: 3
+  comments_appreciated: 1
+  comments_by_author: 0
+  comments_by_reviewers: 3
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-s3#585 has been "pull-was-merged".
+  failed_builds: 0
+  files: 1
+  hoc: 12
+  issue: 585
+  repository: 14093966
+  review: 2026-11-14 02:40:18.000000000 Z
+  succeeded_builds: 8
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-11-14 02:49:53.000000000 Z
+  where: github
+  who: 8086956
+- _id: 784892
+  _job: 50713785761
+  _time: 2026-12-21 02:29:43.945159091 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/com.qulice-qulice-maven-plugin-0.x
+  comments: 0
+  comments_appreciated: 0
+  comments_by_author: 0
+  comments_by_reviewers: 0
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-xml#566 has been "pull-was-merged".
+  failed_builds: 0
+  files: 1
+  hoc: 2
+  issue: 566
+  repository: 13717355
+  succeeded_builds: 11
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-11-02 07:26:19.000000000 Z
+  where: github
+  who: 526301
+- _id: 784893
+  _job: 50713785761
+  _time: 2026-12-21 02:29:56.064750443 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: '306'
+  comments: 0
+  comments_appreciated: 0
+  comments_by_author: 0
+  comments_by_reviewers: 0
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-log#318 has been "pull-was-merged".
+  failed_builds: 0
+  files: 2
+  hoc: 35
+  issue: 318
+  repository: 12262782
+  succeeded_builds: 7
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-11-23 19:54:25.000000000 Z
+  where: github
+  who: 526301
+- _id: 784894
+  _job: 50713785761
+  _time: 2026-12-21 02:30:04.185019014 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: dependabot/maven/com.fasterxml.jackson.core-jackson-databind-2.18.11
+  comments: 2
+  comments_appreciated: 0
+  comments_by_author: 1
+  comments_by_reviewers: 1
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-http#653 has been "pull-was-closed".
+  failed_builds: 0
+  files: 1
+  hoc: 2
+  issue: 653
+  repository: 16312153
+  succeeded_builds: 11
+  suggestions: 0
+  what: pull-was-closed
+  when: 2026-11-16 14:40:11.000000000 Z
+  where: github
+  who: 49699333
+- _id: 784895
+  _job: 50713785761
+  _time: 2026-12-21 02:30:14.731961260 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/crate-ci-typos-1.x
+  comments: 3
+  comments_appreciated: 1
+  comments_by_author: 0
+  comments_by_reviewers: 3
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-dynamo#611 has been "pull-was-merged".
+  failed_builds: 0
+  files: 1
+  hoc: 2
+  issue: 611
+  repository: 12589687
+  review: 2026-11-10 02:48:54.000000000 Z
+  succeeded_builds: 10
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-11-10 04:11:07.000000000 Z
+  where: github
+  who: 8086956
+- _id: 784896
+  _job: 50713785761
+  _time: 2026-12-21 02:30:33.901174001 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: '49'
+  comments: 0
+  comments_appreciated: 0
+  comments_by_author: 0
+  comments_by_reviewers: 0
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-xml#567 has been "pull-was-merged".
+  failed_builds: 0
+  files: 1
+  hoc: 2
+  issue: 567
+  repository: 13717355
+  review: 2026-11-02 07:13:20.000000000 Z
+  succeeded_builds: 11
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-11-02 07:27:40.000000000 Z
+  where: github
+  who: 526301
+- _id: 784897
+  _job: 50713785761
+  _time: 2026-12-21 02:30:45.704022225 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/java
+  comments: 0
+  comments_appreciated: 0
+  comments_by_author: 0
+  comments_by_reviewers: 0
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-log#320 has been "pull-was-merged".
+  failed_builds: 0
+  files: 1
+  hoc: 2
+  issue: 320
+  repository: 12262782
+  succeeded_builds: 9
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-11-19 05:38:55.000000000 Z
+  where: github
+  who: 29139614
+- _id: 784898
+  _job: 50713785761
+  _time: 2026-12-21 02:30:56.496697454 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: dependabot/maven/com.google.guava-guava-33.7.1-jre
+  comments: 2
+  comments_appreciated: 0
+  comments_by_author: 1
+  comments_by_reviewers: 1
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-http#654 has been "pull-was-closed".
+  failed_builds: 0
+  files: 1
+  hoc: 2
+  issue: 654
+  repository: 16312153
+  succeeded_builds: 11
+  suggestions: 0
+  what: pull-was-closed
+  when: 2026-11-10 23:21:59.000000000 Z
+  where: github
+  who: 49699333
+- _id: 784899
+  _job: 50713785761
+  _time: 2026-12-21 02:31:06.148250866 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/greenmail-monorepo
+  comments: 3
+  comments_appreciated: 1
+  comments_by_author: 0
+  comments_by_reviewers: 3
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-email#178 has been "pull-was-merged".
+  failed_builds: 0
+  files: 1
+  hoc: 2
+  issue: 178
+  repository: 25780072
+  review: 2026-12-17 02:43:00.000000000 Z
+  succeeded_builds: 8
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-12-17 02:50:10.000000000 Z
+  where: github
+  who: 8086956
+- _id: 784900
+  _job: 50713785761
+  _time: 2026-12-21 02:31:20.337841232 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/org.codehaus.mojo-build-helper-maven-plugin-3.x
+  comments: 3
+  comments_appreciated: 1
+  comments_by_author: 0
+  comments_by_reviewers: 3
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-dynamo#612 has been "pull-was-merged".
+  failed_builds: 0
+  files: 1
+  hoc: 2
+  issue: 612
+  repository: 12589687
+  review: 2026-11-10 08:49:26.000000000 Z
+  succeeded_builds: 8
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-11-10 09:04:03.000000000 Z
+  where: github
+  who: 8086956
+- _id: 784901
+  _job: 50713785761
+  _time: 2026-12-21 02:31:36.844774609 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/crate-ci-typos-1.x
+  comments: 0
+  comments_appreciated: 0
+  comments_by_author: 0
+  comments_by_reviewers: 0
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-xml#568 has been "pull-was-merged".
+  failed_builds: 0
+  files: 1
+  hoc: 2
+  issue: 568
+  repository: 13717355
+  succeeded_builds: 12
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-11-03 11:33:42.000000000 Z
+  where: github
+  who: 526301
+- _id: 784902
+  _job: 50713785761
+  _time: 2026-12-21 02:31:47.735969110 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: dependabot/maven/org.jsoup-jsoup-1.23.2
+  comments: 1
+  comments_appreciated: 0
+  comments_by_author: 1
+  comments_by_reviewers: 0
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-http#655 has been "pull-was-closed".
+  failed_builds: 0
+  files: 1
+  hoc: 2
+  issue: 655
+  repository: 16312153
+  review: 2026-11-13 09:50:12.000000000 Z
+  succeeded_builds: 11
+  suggestions: 0
+  what: pull-was-closed
+  when: 2026-11-16 14:40:12.000000000 Z
+  where: github
+  who: 49699333
+- _id: 784903
+  _job: 50713785761
+  _time: 2026-12-21 02:31:57.335082366 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/error-prone-monorepo
+  comments: 3
+  comments_appreciated: 1
+  comments_by_author: 0
+  comments_by_reviewers: 3
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-email#179 has been "pull-was-merged".
+  failed_builds: 0
+  files: 1
+  hoc: 2
+  issue: 179
+  repository: 25780072
+  review: 2026-12-17 02:42:57.000000000 Z
+  succeeded_builds: 8
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-12-17 02:59:43.000000000 Z
+  where: github
+  who: 8086956
+- _id: 784904
+  _job: 50713785761
+  _time: 2026-12-21 02:32:12.585537510 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/reviewdog-action-actionlint-1.x
+  comments: 0
+  comments_appreciated: 0
+  comments_by_author: 0
+  comments_by_reviewers: 0
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-dynamo#613 has been "pull-was-merged".
+  failed_builds: 0
+  files: 1
+  hoc: 2
+  issue: 613
+  repository: 12589687
+  succeeded_builds: 10
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-11-10 22:26:38.000000000 Z
+  where: github
+  who: 29139614
+- _id: 784905
+  _job: 50713785761
+  _time: 2026-12-21 02:32:23.112823674 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: dependabot/maven/com.fasterxml.jackson.core-jackson-core-2.18.11
+  comments: 1
+  comments_appreciated: 0
+  comments_by_author: 0
+  comments_by_reviewers: 1
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-http#656 has been "pull-was-merged".
+  failed_builds: 0
+  files: 1
+  hoc: 2
+  issue: 656
+  repository: 16312153
+  succeeded_builds: 11
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-11-07 15:35:09.000000000 Z
+  where: github
+  who: 526301
+- _id: 784906
+  _job: 50713785761
+  _time: 2026-12-21 02:32:32.023835015 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/aws-java-sdk-v2-monorepo
+  comments: 0
+  comments_appreciated: 0
+  comments_by_author: 0
+  comments_by_reviewers: 0
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-dynamo#615 has been "pull-was-merged".
+  failed_builds: 0
+  files: 1
+  hoc: 10
+  issue: 615
+  repository: 12589687
+  succeeded_builds: 8
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-11-11 05:02:03.000000000 Z
+  where: github
+  who: 29139614
+- _id: 784907
+  _job: 50713785761
+  _time: 2026-12-21 02:32:42.232753807 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/crate-ci-typos-1.x
+  comments: 1
+  comments_appreciated: 0
+  comments_by_author: 0
+  comments_by_reviewers: 1
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-http#657 has been "pull-was-merged".
+  failed_builds: 0
+  files: 1
+  hoc: 2
+  issue: 657
+  repository: 16312153
+  succeeded_builds: 13
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-11-07 15:34:42.000000000 Z
+  where: github
+  who: 526301
+- _id: 784908
+  _job: 50713785761
+  _time: 2026-12-21 02:32:53.355220063 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/org.owasp-dependency-check-maven-12.x
+  comments: 3
+  comments_appreciated: 1
+  comments_by_author: 0
+  comments_by_reviewers: 3
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-http#658 has been "pull-was-merged".
+  failed_builds: 0
+  files: 1
+  hoc: 2
+  issue: 658
+  repository: 16312153
+  review: 2026-11-07 16:18:54.000000000 Z
+  succeeded_builds: 11
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-11-07 17:02:51.000000000 Z
+  where: github
+  who: 8086956
+- _id: 784909
+  _job: 50713785761
+  _time: 2026-12-21 02:33:04.626689452 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/reviewdog-action-actionlint-1.x
+  comments: 3
+  comments_appreciated: 1
+  comments_by_author: 0
+  comments_by_reviewers: 3
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-http#659 has been "pull-was-merged".
+  failed_builds: 0
+  files: 1
+  hoc: 2
+  issue: 659
+  repository: 16312153
+  review: 2026-11-07 16:18:51.000000000 Z
+  succeeded_builds: 13
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-11-07 16:29:03.000000000 Z
+  where: github
+  who: 8086956
+- _id: 784910
+  _job: 50713785761
+  _time: 2026-12-21 02:33:16.921507989 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/byte-buddy.version
+  comments: 3
+  comments_appreciated: 1
+  comments_by_author: 0
+  comments_by_reviewers: 3
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-http#660 has been "pull-was-merged".
+  failed_builds: 0
+  files: 1
+  hoc: 2
+  issue: 660
+  repository: 16312153
+  review: 2026-11-08 02:36:49.000000000 Z
+  succeeded_builds: 11
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-11-08 02:55:23.000000000 Z
+  where: github
+  who: 8086956
+- _id: 784911
+  _job: 50713785761
+  _time: 2026-12-21 02:33:27.803932654 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/org.apache.commons-commons-lang3-3.x
+  comments: 3
+  comments_appreciated: 1
+  comments_by_author: 0
+  comments_by_reviewers: 3
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-http#661 has been "pull-was-merged".
+  failed_builds: 0
+  files: 1
+  hoc: 2
+  issue: 661
+  repository: 16312153
+  review: 2026-11-08 02:36:45.000000000 Z
+  succeeded_builds: 11
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-11-08 02:45:24.000000000 Z
+  where: github
+  who: 8086956
+- _id: 784912
+  _job: 50713785761
+  _time: 2026-12-21 02:33:38.624749673 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/davidanson-markdownlint-cli2-action-25.x
+  comments: 3
+  comments_appreciated: 1
+  comments_by_author: 0
+  comments_by_reviewers: 3
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-http#663 has been "pull-was-merged".
+  failed_builds: 0
+  files: 1
+  hoc: 2
+  issue: 663
+  repository: 16312153
+  review: 2026-11-08 08:22:12.000000000 Z
+  succeeded_builds: 14
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-11-08 08:31:00.000000000 Z
+  where: github
+  who: 8086956
+- _id: 784913
+  _job: 50713785761
+  _time: 2026-12-21 02:33:52.233955205 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/org.owasp-dependency-check-maven-13.x
+  comments: 3
+  comments_appreciated: 1
+  comments_by_author: 0
+  comments_by_reviewers: 3
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-http#665 has been "pull-was-merged".
+  failed_builds: 0
+  files: 1
+  hoc: 2
+  issue: 665
+  repository: 16312153
+  review: 2026-11-08 16:51:16.000000000 Z
+  succeeded_builds: 11
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-11-08 17:01:09.000000000 Z
+  where: github
+  who: 8086956
+- _id: 784914
+  _job: 50713785761
+  _time: 2026-12-21 02:34:10.172831041 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/ubuntu-26.x
+  comments: 0
+  comments_appreciated: 0
+  comments_by_author: 0
+  comments_by_reviewers: 0
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-http#666 has been "pull-was-merged".
+  failed_builds: 0
+  files: 10
+  hoc: 20
+  issue: 666
+  repository: 16312153
+  succeeded_builds: 15
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-12-14 23:49:01.000000000 Z
+  where: github
+  who: 29139614
+- _id: 784915
+  _job: 50713785761
+  _time: 2026-12-21 02:34:22.321693309 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/crate-ci-typos-1.x
+  comments: 3
+  comments_appreciated: 1
+  comments_by_author: 0
+  comments_by_reviewers: 3
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-http#667 has been "pull-was-merged".
+  failed_builds: 0
+  files: 1
+  hoc: 2
+  issue: 667
+  repository: 16312153
+  review: 2026-11-12 02:43:31.000000000 Z
+  succeeded_builds: 13
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-11-12 03:17:28.000000000 Z
+  where: github
+  who: 8086956
+- _id: 784916
+  _job: 50713785761
+  _time: 2026-12-21 02:34:41.446583837 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: renovate/guava-monorepo
+  comments: 0
+  comments_appreciated: 0
+  comments_by_author: 0
+  comments_by_reviewers: 0
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-http#668 has been "pull-was-merged".
+  failed_builds: 0
+  files: 1
+  hoc: 2
+  issue: 668
+  repository: 16312153
+  succeeded_builds: 11
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-11-11 06:37:33.000000000 Z
+  where: github
+  who: 526301
+- _id: 784917
+  _job: 50713785761
+  _time: 2026-12-21 02:34:51.144767091 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: upgrade-deps
+  comments: 1
+  comments_appreciated: 0
+  comments_by_author: 1
+  comments_by_reviewers: 0
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-http#669 has been "pull-was-merged".
+  failed_builds: 0
+  files: 9
+  hoc: 125
+  issue: 669
+  repository: 16312153
+  review: 2026-11-11 02:25:28.000000000 Z
+  succeeded_builds: 11
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-11-16 14:38:08.000000000 Z
+  where: github
+  who: 526301
+- _id: 784918
+  _job: 50713785761
+  _time: 2026-12-21 02:35:00.665420173 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: '588'
+  comments: 0
+  comments_appreciated: 0
+  comments_by_author: 0
+  comments_by_reviewers: 0
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-http#672 has been "pull-was-merged".
+  failed_builds: 0
+  files: 3
+  hoc: 69
+  issue: 672
+  repository: 16312153
+  succeeded_builds: 10
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-11-25 07:44:30.000000000 Z
+  where: github
+  who: 526301
+- _id: 784919
+  _job: 50713785761
+  _time: 2026-12-21 02:35:09.376324022 Z
+  _version: 0.19.16/0.61.1/0.17.23
+  branch: '178'
+  comments: 1
+  comments_appreciated: 0
+  comments_by_author: 1
+  comments_by_reviewers: 0
+  comments_resolved: 0
+  comments_to_code: 0
+  details: Apparently, jcabi/jcabi-http#673 has been "pull-was-merged".
+  failed_builds: 0
+  files: 14
+  hoc: 471
+  issue: 673
+  repository: 16312153
+  succeeded_builds: 10
+  suggestions: 0
+  what: pull-was-merged
+  when: 2026-11-27 09:18:55.000000000 Z
+  where: github
+  who: 526301
